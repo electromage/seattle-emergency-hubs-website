@@ -1652,3 +1652,121 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   margin-top: 0.5rem;
   margin-bottom: 0 !important;
 }
+
+/* --- History timeline (About page) ------------------ */
+.timeline {
+  list-style: none;
+  position: relative;
+  margin: 1.25rem 0 0.5rem;
+  padding-left: 2rem;
+}
+/* The vertical rail */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  left: 0.55rem;
+  width: var(--rule-width);
+  background: var(--color-border);
+  border-radius: var(--radius);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+/* The marker on the rail */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.95rem;
+  top: 0.95rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid var(--color-bg);
+  box-shadow: 0 0 0 var(--rule-width) var(--color-primary);
+}
+.timeline-card {
+  background: var(--color-surface);
+  border-left: var(--rule-width) solid var(--color-primary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.85rem 1.1rem;
+}
+.timeline-year {
+  display: inline-block;
+  background: var(--color-primary);
+  color: var(--color-on-brand);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius);
+  margin-bottom: 0.45rem;
+}
+.timeline-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.timeline-card p + p { margin-top: 0.4rem; }
+
+/* The latest entry: the story is still underway */
+.timeline-item.is-current::before {
+  background: var(--color-bg);
+  box-shadow: 0 0 0 var(--rule-width) var(--color-accent);
+}
+.timeline-item.is-current .timeline-card { border-left-color: var(--color-accent); }
+.timeline-note {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+/* Month-by-month steps inside a busy year */
+.timeline-sub {
+  list-style: none;
+  position: relative;
+  margin: 0.2rem 0 0 0.35rem;
+  padding-left: 1.4rem;
+}
+.timeline-sub::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.2rem;
+  width: 2px;
+  background: var(--color-border);
+}
+.timeline-sub > li {
+  position: relative;
+  padding: 0.3rem 0;
+}
+.timeline-sub > li::before {
+  content: "";
+  position: absolute;
+  left: -1.5rem;
+  top: 0.55rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid var(--color-surface);
+}
+.timeline-month {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 0.1rem;
+}
+.timeline-item.is-current .timeline-sub > li:last-child::before {
+  background: var(--color-accent);
+}
+.timeline-card > .timeline-note { margin-top: 0.5rem; }
