@@ -40,7 +40,9 @@ const escapeHtml = (value) =>
    pages and mailto: links stay as they are. */
 marked.use({
   renderer: {
-    link(href, title, text) {
+    // marked 13+ passes one token object; the link text has to be rendered from its child tokens.
+    link({ href, title, tokens }) {
+      const text = this.parser.parseInline(tokens);
       const url = String(href ?? '');
       const attrs = [`href="${escapeHtml(url)}"`];
       if (title) attrs.push(`title="${escapeHtml(title)}"`);
