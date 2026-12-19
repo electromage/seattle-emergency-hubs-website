@@ -101,6 +101,11 @@
      purpose -- a dark value here leaves Google's dark text unreadable.
      A skin may tint it, but keep it light. */
   --embed-calendar-bg: #ffffff;
+  /* Dark mode fakes the calendar's dark mode by inverting the whole embed
+     and turning the hues back round (see the dark block). js/theme.js then
+     picks a bgcolor that comes out as --color-surface after the filter.
+     Leave it `none` to keep the calendar light. */
+  --embed-calendar-filter: none;
   /* Water on the Hub Finder map, which is drawn by the Maps JS API and
      so can genuinely follow the theme. */
   --map-water:         #c9dced;
@@ -183,6 +188,12 @@
   --overlay-menu-hover:     rgba(255,255,255,0.08);
 
   --map-water:        #0b2030;
+
+  /* Invert, then rotate the hues back so event colours keep their hue.
+     Inverting 88% rather than 100% turns Google's white panel dark grey
+     instead of pure black. js/theme.js undoes invert(<amount>)
+     hue-rotate(180deg) to pick bgcolor, so keep that shape. */
+  --embed-calendar-filter: invert(0.88) hue-rotate(180deg);
 
   --shadow:            0 2px 8px rgba(0,0,0,0.40);
 }
@@ -907,6 +918,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   min-height: 600px;
   border: 0;
   display: block;
+  filter: var(--embed-calendar-filter);
 }
 
 .calendar-frame-agenda {
@@ -1039,6 +1051,99 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
 .hub-info-item .value {
   font-size: 0.95rem;
   color: var(--color-text);
+}
+
+/* Hub page sections: the blocks editors stack in the CMS. Markup comes from
+   js/hub-page-render.mjs; the types are listed in admin/config.yml. */
+.hub-serving { margin-bottom: 1.5rem; }
+.hub-section { margin-top: 1.5rem; }
+.hub-section > :last-child,
+.hub-section > div > :last-child { margin-bottom: 0; }
+.hub-section ul,
+.hub-section ol { margin: 0 0 1rem 1.25rem; }
+
+/* Optional tinted band behind a section */
+.hub-bg--blue,
+.hub-bg--green,
+.hub-bg--yellow {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius);
+}
+.hub-bg--blue   { background: var(--surface-info); }
+.hub-bg--green  { background: var(--surface-success); }
+.hub-bg--yellow { background: var(--surface-warning); }
+
+.hub-section-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Image & text */
+.hub-image-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+.hub-image-text--left .hub-image-text-media { order: -1; }
+.hub-image-text-media { margin: 0; }
+.hub-image-text-media img,
+.hub-gallery-item img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  background: var(--surface-media);
+}
+
+/* Card grid */
+.hub-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.hub-tile {
+  background: var(--color-bg);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+.hub-bg--blue .hub-tile,
+.hub-bg--green .hub-tile,
+.hub-bg--yellow .hub-tile { background: var(--color-surface); }
+.hub-tile-icon {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.hub-tile h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+.hub-tile p { font-size: 0.92rem; margin-bottom: 0.5rem; }
+.hub-tile-link { font-size: 0.9rem; font-weight: 600; }
+
+/* Photo gallery */
+.hub-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.hub-gallery-item { margin: 0; }
+.hub-gallery-item img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.hub-gallery-item figcaption {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 640px) {
+  .hub-image-text { grid-template-columns: 1fr; }
+  .hub-image-text--left .hub-image-text-media { order: 0; }
+  .hub-detail { padding: 1.25rem; }
 }
 
 /* --- Resources -------------------------------------- */

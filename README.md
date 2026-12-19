@@ -165,6 +165,42 @@ For Netlify deploys, this is generated automatically from the environment variab
 
 For local/manual testing, you can also set the `seh-google-maps-api-key` meta tag directly in `hub-finder.html`.
 
+## Hub pages in the CMS
+
+Hub pages can be edited in the CMS under **Hub Pages**. Each page has a few basics (name, area served, info boxes) and then a stack of sections that editors add, reorder and style: Text, Image & text, Card grid, Call to action and Photo gallery, each with an optional tinted background. The preview beside the form is the real page, rendered with the site's styles.
+
+How it fits together:
+
+- `content/hub-pages/<slug>.md` holds a hub's content. The CMS edits these.
+- `npm run build:hubs` (`tools/build-hub-pages.mjs`) turns each into `hubs/<slug>.html`. Netlify runs it on every deploy, and it stops the deploy if a page has a problem, such as an image without a description.
+- `js/hub-page-render.mjs` draws the page. The build and the CMS preview (`admin/preview.mjs`) both use it, so the preview always matches the published page.
+- Generated pages aren't committed (see `.gitignore`). Run `npm run build:hubs` after cloning to see them locally.
+
+Fremont is the first hub moved over; the others are still hand-written HTML in `hubs/`. To move another hub:
+
+1. Create `content/hub-pages/<slug>.md` with its content, using `fremont.md` as the pattern (or create it in the CMS).
+2. Add `hubs/<slug>.html` to `.gitignore` and run `git rm --cached hubs/<slug>.html`.
+3. Run `npm run build:hubs` and compare the page with the old one.
+
+To add a new kind of section, add it in three places: the `types` list in `admin/config.yml`, a renderer in `js/hub-page-render.mjs`, and its styles under "Hub page sections" in `css/style.css`.
+
+Decap and marked are loaded from unpkg at exact versions with integrity hashes (`admin/index.html`); the comment there explains how to upgrade them.
+
+## Updating the Hub Finder's hub list
+
+The Hub Finder reads `data/hubs.kml`, a copy of the [Seattle NeighborLink Map](https://www.google.com/maps/d/u/0/viewer?mid=1mtS4LK_-BMm2TqP2su-Y1cIZUOk). After the map is edited, refresh the copy:
+
+```sh
+npm run update:hubs
+```
+
+The script downloads the map, lists every place that was added, removed or changed, layer by layer, and asks before saving. It keeps every layer of the map as Google exports it, except photos, which the site doesn't use. If the map hasn't changed, it says so and leaves the file alone. It refuses to save a download that isn't a map or has no "Sector Hubs" layers, and it warns before saving if a layer disappears or the map shrinks by more than 10%.
+
+It doesn't commit. Look over `git diff data/hubs.kml`, try the Hub Finder, then commit.
+
+- `npm run update:hubs -- --dry-run` shows the changes without saving.
+- `npm run update:hubs -- --file export.kml` compares a KML you exported by hand instead of downloading.
+
 ## Contact form
 
 `contact.html` posts to a Netlify Function (`netlify/functions/contact.mjs`, served at `/api/contact`) that checks a Cloudflare Turnstile spam challenge and then emails the message through [Resend](https://resend.com). Replies go straight to the sender: the email's Reply-To is the address they entered.

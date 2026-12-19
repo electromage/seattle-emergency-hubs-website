@@ -130,6 +130,9 @@
      dark mode, so keep this LIGHT in both blocks -- a dark value leaves
      Google's dark text unreadable. */
   --embed-calendar-bg: #ffffff;
+  /* Dark mode inverts the calendar embed with this filter, and js/theme.js
+     matches its background to --color-surface. `none` keeps it light. */
+  --embed-calendar-filter: none;
   /* Water on the Hub Finder map, which the Maps JS API draws, so it can
      genuinely follow the theme. */
   --map-water:         #c9dced;

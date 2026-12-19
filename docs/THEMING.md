@@ -250,6 +250,10 @@ Honest limits, so nobody hunts for a bug that isn't there:
   `js/theme.js` sets from `--embed-calendar-bg`. Google's embed has **no dark
   mode**, so that token deliberately stays light in both themes — a dark value
   leaves Google's own dark text unreadable. Changing it reloads the iframe.
+  Dark mode fakes one instead: `--embed-calendar-filter` draws the iframe
+  through `invert(0.88) hue-rotate(180deg)`, and `js/theme.js` picks the bgcolor
+  that comes out of that filter as `--color-surface`. Event colours keep their
+  hue but flip lightness. Set the token to `none` to keep the calendar light.
 - **The Hub Finder map** *does* follow the theme: it uses the Maps JS API, so
   `js/theme.js` builds a style array from the tokens and the markers read
   their colours from the palette. This one needs an API key to see locally.

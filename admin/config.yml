@@ -6,6 +6,118 @@ media_folder: "images/uploads"
 public_folder: "/images/uploads"
 
 collections:
+  # Each hub's own page, built from stacked sections. The build
+  # (tools/build-hub-pages.mjs) turns content/hub-pages/<slug>.md into
+  # hubs/<slug>.html; the live preview uses the same renderer
+  # (js/hub-page-render.mjs, wired up in admin/preview.mjs). Hubs not listed
+  # here are still hand-written pages in hubs/.
+  - name: "hub_pages"
+    label: "Hub Pages"
+    label_singular: "Hub Page"
+    description: "Each hub's own page. Pick a hub to edit its details and sections; the preview on the right shows the page as it will look."
+    folder: "content/hub-pages"
+    create: true
+    identifier_field: "slug"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    preview_path: "hubs/{{slug}}.html"
+    sortable_fields: ["title"]
+    fields:
+      - { label: "Hub name", name: "title", widget: "string", hint: "The big heading at the top of the page. Example: Fremont Hub" }
+      - label: "Page address"
+        name: "slug"
+        widget: "string"
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Lowercase letters, numbers and hyphens only, like fremont or rainier-valley"]
+        hint: "The page lives at hubs/<this>.html. Set it once when creating a page; changing it later does not move the page. For a new hub, also add it to Hubs → Hub List so it gets a card and a menu link."
+      - { label: "Area served", name: "serving", widget: "string", required: false, hint: "The line under the heading. Example: Serving Fremont, Wallingford, and Green Lake" }
+      - label: "Info boxes"
+        name: "details"
+        widget: "list"
+        required: false
+        summary: "{{fields.label}}: {{fields.value}}"
+        hint: "The grid of small boxes under the heading: status, coordinator, meeting time, and so on. Drag to reorder."
+        fields:
+          - { label: "Label", name: "label", widget: "string", hint: "Example: Regular Meeting" }
+          - { label: "Value", name: "value", widget: "string", hint: "Example: 1st Wednesday, 6:00 PM" }
+      - label: "Sections"
+        name: "sections"
+        widget: "list"
+        label_singular: "section"
+        required: false
+        hint: "The body of the page, top to bottom. Add a section, pick what kind it is, and drag sections to reorder them."
+        types:
+          - label: "Text"
+            name: "text"
+            widget: "object"
+            summary: "Text: {{fields.heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Text", name: "body", widget: "markdown", buttons: ["bold", "italic", "link", "heading-three", "bulleted-list", "numbered-list", "quote"], editor_components: [] }
+              - &background { label: "Background", name: "background", widget: "select", default: "none", options: [{ label: "None", value: "none" }, { label: "Soft blue", value: "blue" }, { label: "Soft green", value: "green" }, { label: "Soft yellow", value: "yellow" }], hint: "A tinted band behind the section, to set it apart." }
+          - label: "Image & text"
+            name: "imageText"
+            widget: "object"
+            summary: "Image & text: {{fields.heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Text", name: "body", widget: "markdown", required: false, buttons: ["bold", "italic", "link", "heading-three", "bulleted-list", "numbered-list", "quote"], editor_components: [] }
+              - { label: "Image", name: "image", widget: "image", hint: "Please resize to about 1600px wide before uploading." }
+              - { label: "Image description", name: "imageAlt", widget: "string", required: false, hint: "Required when there's an image: describe it for people using screen readers. Example: Volunteers unloading supplies at the hub box." }
+              - { label: "Image side", name: "imageSide", widget: "select", default: "right", options: [{ label: "Right of the text", value: "right" }, { label: "Left of the text", value: "left" }], hint: "On phones the image always sits above the text." }
+              - *background
+          - label: "Card grid"
+            name: "cards"
+            widget: "object"
+            summary: "Cards: {{fields.heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Intro", name: "intro", widget: "markdown", required: false, buttons: ["bold", "italic", "link"], editor_components: [] }
+              - label: "Cards"
+                name: "cards"
+                widget: "list"
+                summary: "{{fields.icon}} {{fields.title}}"
+                fields:
+                  - { label: "Icon", name: "icon", widget: "string", required: false, hint: "Optional. One emoji, like 📻 or 🩹" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Text", name: "text", widget: "markdown", required: false, buttons: ["bold", "italic", "link"], editor_components: [] }
+                  - { label: "Link text", name: "linkLabel", widget: "string", required: false, hint: "Optional. Example: Learn more" }
+                  - { label: "Link address", name: "linkUrl", widget: "string", required: false, hint: "A web address, or a page on this site like ../calendar.html" }
+              - *background
+          - label: "Call to action"
+            name: "cta"
+            widget: "object"
+            summary: "Call to action: {{fields.heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Text", name: "body", widget: "markdown", required: false, buttons: ["bold", "italic", "link"], editor_components: [] }
+              - label: "Buttons"
+                name: "buttons"
+                widget: "list"
+                summary: "{{fields.label}}"
+                fields:
+                  - { label: "Button text", name: "label", widget: "string" }
+                  - { label: "Link address", name: "url", widget: "string", hint: "A web address, an email as mailto:name@example.org, or a page on this site like ../calendar.html" }
+                  - { label: "Style", name: "style", widget: "select", default: "primary", options: [{ label: "Blue (primary)", value: "primary" }, { label: "Green (secondary)", value: "secondary" }, { label: "Outline", value: "outline" }] }
+              - *background
+          - label: "Photo gallery"
+            name: "gallery"
+            widget: "object"
+            summary: "Gallery: {{fields.heading}}"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Intro", name: "intro", widget: "markdown", required: false, buttons: ["bold", "italic", "link"], editor_components: [] }
+              - label: "Photos"
+                name: "images"
+                widget: "list"
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Photo", name: "image", widget: "image", hint: "Please resize to about 1600px wide before uploading." }
+                  - { label: "Description", name: "alt", widget: "string", hint: "Describe the photo for people using screen readers." }
+                  - { label: "Caption", name: "caption", widget: "string", required: false, hint: "Optional. Shown under the photo." }
+              - *background
+      - { label: "Search description", name: "description", widget: "text", required: false, hint: "Optional. Shown in search results and link previews." }
+      - { label: "Draft", name: "draft", widget: "boolean", required: false, default: false, hint: "A draft page isn't built, so the hand-written page (if any) or nothing is shown instead." }
+
   # One markdown file per post. The build (tools/build-blog.mjs) turns each into
   # blog/<slug>.html and rebuilds content/posts.json, so there is no URL field to
   # fill in and no page to create by hand.
