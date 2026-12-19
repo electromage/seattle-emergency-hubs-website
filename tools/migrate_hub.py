@@ -493,6 +493,10 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="{description}" />
   <title>{name} – Seattle Emergency Hubs</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/uploads/favicon-64.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="../images/uploads/favicon-128.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="../images/uploads/favicon-256.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <script>try{{if(localStorage.getItem("seh-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}}catch(e){{}}</script>
   <link rel="stylesheet" href="../css/style.css" />
 </head>
