@@ -638,9 +638,10 @@
 
           const ext = {};
           for (const dataEl of pm.getElementsByTagName('Data')) {
-            const key = dataEl.getAttribute('name');
+            // The source map spells some fields with a trailing colon ("Hub Location:"), so strip it.
+            const key = (dataEl.getAttribute('name') || '').trim().replace(/:$/, '').trim();
             const val = dataEl.getElementsByTagName('value')[0]?.textContent?.trim() || '';
-            ext[key] = val;
+            if (val || !(key in ext)) ext[key] = val;
           }
 
           const captain  = ext['Hub Captain'] || '';

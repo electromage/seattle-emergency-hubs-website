@@ -205,36 +205,36 @@
         <styleUrl>#poly-CCCCCC-3000-56-highlight</styleUrl>
       </Pair>
     </StyleMap>
-    <Style id="poly-CDDC39-3000-22-normal">
+    <Style id="poly-CDDC39-1392-0-normal">
       <LineStyle>
         <color>ff39dccd</color>
-        <width>3</width>
+        <width>1.392</width>
       </LineStyle>
       <PolyStyle>
-        <color>1639dccd</color>
+        <color>0039dccd</color>
         <fill>1</fill>
         <outline>1</outline>
       </PolyStyle>
     </Style>
-    <Style id="poly-CDDC39-3000-22-highlight">
+    <Style id="poly-CDDC39-1392-0-highlight">
       <LineStyle>
         <color>ff39dccd</color>
-        <width>4.5</width>
+        <width>2.088</width>
       </LineStyle>
       <PolyStyle>
-        <color>1639dccd</color>
+        <color>0039dccd</color>
         <fill>1</fill>
         <outline>1</outline>
       </PolyStyle>
     </Style>
-    <StyleMap id="poly-CDDC39-3000-22">
+    <StyleMap id="poly-CDDC39-1392-0">
       <Pair>
         <key>normal</key>
-        <styleUrl>#poly-CDDC39-3000-22-normal</styleUrl>
+        <styleUrl>#poly-CDDC39-1392-0-normal</styleUrl>
       </Pair>
       <Pair>
         <key>highlight</key>
-        <styleUrl>#poly-CDDC39-3000-22-highlight</styleUrl>
+        <styleUrl>#poly-CDDC39-1392-0-highlight</styleUrl>
       </Pair>
     </StyleMap>
     <Style id="poly-F8971B-1000-20-normal">
@@ -273,28 +273,29 @@
       <name>Central West Sector Hubs</name>
       <Placemark>
         <name>Magnolia Village Emergency Hub </name>
-        <description><![CDATA[description: An active hub that will set up for exercises and after an emergency. <br><br><br>Hub Location: 33rd Ave. West and West Smith St  , South Playfield, Southwest corner<br>Hub Captain: Bill Fay<br>Email: bfay2191@gmail.com <br>Phone: 206-323-0566 <br>Website: http://magnoliaemergencyhub.com<br>X Coordinate: -122.3985955<br>Y Coordinate: 47.6418527<br>CERT Members: Bill Fay (bfay2191@gmail.com)<br>CERT Members 2: Daniel Stordahl (W7YLK@outlook.com)]]></description>
+        <description><![CDATA[description: An active Hub that will set up for disaster practices - and after an emergency. <br><br><br>Hub Location: Magnolia Playfield (33rd Ave W and W Smith St) - SW corner of the playfield<br>Hub Captain: Bill Fay<br>Email: MagnoliaEmerHub@gmail.com<br><br>Phone: 206-323-0566 <br>Website: https://magnoliaemergencyhub.com<br>X Coordinate: -122.3985955<br>Y Coordinate: 47.6418527<br>CERT Members: Bill Fay <br>CERT Members 2: Daniel Stordahl]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
-            <value>An active hub that will set up for exercises and after an emergency. 
+            <value>An active Hub that will set up for disaster practices - and after an emergency. 
 
 </value>
           </Data>
           <Data name="Hub Location">
-            <value>33rd Ave. West and West Smith St  , South Playfield, Southwest corner</value>
+            <value>Magnolia Playfield (33rd Ave W and W Smith St) - SW corner of the playfield</value>
           </Data>
           <Data name="Hub Captain">
             <value>Bill Fay</value>
           </Data>
           <Data name="Email">
-            <value>bfay2191@gmail.com </value>
+            <value>MagnoliaEmerHub@gmail.com
+</value>
           </Data>
           <Data name="Phone">
             <value>206-323-0566 </value>
           </Data>
           <Data name="Website">
-            <value>http://magnoliaemergencyhub.com</value>
+            <value>https://magnoliaemergencyhub.com</value>
           </Data>
           <Data name="X Coordinate">
             <value>-122.3985955</value>
@@ -303,10 +304,10 @@
             <value>47.6418527</value>
           </Data>
           <Data name="CERT Members">
-            <value>Bill Fay (bfay2191@gmail.com)</value>
+            <value>Bill Fay </value>
           </Data>
           <Data name="CERT Members 2">
-            <value>Daniel Stordahl (W7YLK@outlook.com)</value>
+            <value>Daniel Stordahl</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -317,7 +318,7 @@
       </Placemark>
       <Placemark>
         <name>West Queen Anne Playfield Hub</name>
-        <description><![CDATA[description: In the south field area<br><br><br><br>Hub Location: 150 W Blaine St<br>Hub Captain: Bill Fay<br><br>Email: bf-books@comcast.net<br>Phone: 206-323-0566<br>Website: https://seattleemergencyhubs.org/queen-anne/<br>X Coordinate: -122.3592889<br>Y Coordinate: 47.63518851<br>CERT Members: <br>CERT Members 2: ]]></description>
+        <description><![CDATA[description: In the south field area<br><br><br><br>Hub Location: 150 W Blaine St<br>Hub Captain: Hub Captain needed!<br><br>Email: bf-books@comcast.net<br>Phone: 206-323-0566<br>Website: https://seattleemergencyhubs.org/queen-anne/<br>X Coordinate: -122.3592889<br>Y Coordinate: 47.63518851<br>CERT Members: <br>CERT Members 2: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -330,7 +331,7 @@
             <value>150 W Blaine St</value>
           </Data>
           <Data name="Hub Captain">
-            <value>Bill Fay
+            <value>Hub Captain needed!
 </value>
           </Data>
           <Data name="Email">
@@ -412,58 +413,58 @@ CERT Members 2:</value>
             <LinearRing>
               <tessellate>1</tessellate>
               <coordinates>
-                -122.4348198,47.6639758,0
-                -122.4368797,47.6593508,0
-                -122.4190273,47.6464008,0
-                -122.4179983,47.6385358,0
-                -122.4087285,47.6320588,0
-                -122.3977428,47.6274308,0
-                -122.38607,47.6262738,0
-                -122.3822931,47.6228038,0
-                -122.3737103,47.6244228,0
-                -122.3678743,47.6218778,0
-                -122.3590986,47.6157743,0
-                -122.3565229,47.6169744,0
-                -122.353648,47.6164537,0
-                -122.3486057,47.6196936,0
-                -122.3473612,47.6240474,0
-                -122.3389934,47.6244518,0
-                -122.3404844,47.6419548,0
-                -122.343585,47.6449548,0
-                -122.3502788,47.6474128,0
-                -122.3560297,47.6501008,0
-                -122.3618665,47.6521828,0
-                -122.3662434,47.6559408,0
-                -122.3707923,47.6584258,0
-                -122.3760922,47.6578338,0
-                -122.385383,47.6628198,0
-                -122.3932788,47.6625888,0
-                -122.4035785,47.6667498,0
-                -122.4063256,47.6707378,0
-                -122.4114743,47.6729918,0
-                -122.424006,47.6666348,0
-                -122.4348198,47.6639758,0
+                -122.4344884,47.6638626,0
+                -122.4365483,47.6592376,0
+                -122.4186959,47.6462876,0
+                -122.417667,47.6384226,0
+                -122.4083971,47.6319456,0
+                -122.3974115,47.6273176,0
+                -122.3857387,47.6261606,0
+                -122.3819618,47.6226906,0
+                -122.373379,47.6243096,0
+                -122.3675431,47.6217646,0
+                -122.3587674,47.6156611,0
+                -122.3561917,47.6168612,0
+                -122.3533167,47.6163405,0
+                -122.3482745,47.6195804,0
+                -122.34703,47.6239342,0
+                -122.3386622,47.6243386,0
+                -122.3401532,47.6418416,0
+                -122.3432538,47.6448416,0
+                -122.3499475,47.6472996,0
+                -122.3556985,47.6499876,0
+                -122.3615353,47.6520696,0
+                -122.3659122,47.6558276,0
+                -122.370461,47.6583126,0
+                -122.3757609,47.6577206,0
+                -122.3850517,47.6627066,0
+                -122.3929475,47.6624756,0
+                -122.4032471,47.6666366,0
+                -122.4059942,47.6706246,0
+                -122.4111429,47.6728786,0
+                -122.4236747,47.6665216,0
+                -122.4344884,47.6638626,0
               </coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
       </Placemark>
       <Placemark>
-        <name>Magnolia Manor Park P-Patch</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact the Seattle Hubs Network if you would like to help organize.<br>Hub Location: 3500 28th Ave W<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: -122.392902<br>Y Coordinate: 47.651914<br>CERT Members: <br>CERT Members 2: ]]></description>
+        <name>Magnolia Manor Park</name>
+        <description><![CDATA[description: We're getting organized!  Contact us to help out!<br>Hub Location: 3500 28th Ave W<br>Hub Captain: Steve Cellini / Laura Osterbrock<br>Email: MagnoliaEmerHub@gmail.com<br>Phone: <br>Website: <br>X Coordinate: -122.392902<br>Y Coordinate: 47.651914<br>CERT Members: <br>CERT Members 2: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
-            <value>This location does not have an active volunteer group, please contact the Seattle Hubs Network if you would like to help organize.</value>
+            <value><![CDATA[We're getting organized!  Contact us to help out!]]></value>
           </Data>
           <Data name="Hub Location">
             <value>3500 28th Ave W</value>
           </Data>
           <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
+            <value>Steve Cellini / Laura Osterbrock</value>
           </Data>
           <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
+            <value>MagnoliaEmerHub@gmail.com</value>
           </Data>
           <Data name="Phone">
             <value/>
@@ -530,91 +531,6 @@ CERT Members 2:</value>
         <Point>
           <coordinates>
             -122.3474829,47.6357148,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Queen Anne P-Patch </name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 3rd Ave N & Lynn St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: <br>CERT Members 2: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[3rd Ave N & Lynn St]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-          <Data name="CERT Members 2">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3523158,47.6388499,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Interbay P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 2451 15th Ave W<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: <br>CERT Members 2: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>2451 15th Ave W</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-          <Data name="CERT Members 2">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3770641,47.6411986,0
           </coordinates>
         </Point>
       </Placemark>
@@ -829,24 +745,150 @@ CERT Members 2:</value>
           </coordinates>
         </Point>
       </Placemark>
+      <Placemark>
+        <name>Bryant Playground Park</name>
+        <description><![CDATA[description: This site is forming - please reach out if you'd like to get involved!<br>Hub Location: <br>Hub Captain: Brian Murphy<br>Email: <br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: <br>CERT Members 2: ]]></description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value><![CDATA[This site is forming - please reach out if you'd like to get involved!]]></value>
+          </Data>
+          <Data name="Hub Location">
+            <value/>
+          </Data>
+          <Data name="Hub Captain">
+            <value>Brian Murphy</value>
+          </Data>
+          <Data name="Email">
+            <value/>
+          </Data>
+          <Data name="Phone">
+            <value/>
+          </Data>
+          <Data name="Website">
+            <value/>
+          </Data>
+          <Data name="X Coordinate">
+            <value/>
+          </Data>
+          <Data name="Y Coordinate">
+            <value/>
+          </Data>
+          <Data name="CERT Members">
+            <value/>
+          </Data>
+          <Data name="CERT Members 2">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -122.2836746,47.6753604,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ella Bailey Park</name>
+        <description><![CDATA[description: Emergency Hub pending<br>Hub Location: <br>Hub Captain: <br>Email: MagnoliaEmerHub@gmail.com<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: <br>CERT Members 2: ]]></description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Emergency Hub pending</value>
+          </Data>
+          <Data name="Hub Location">
+            <value/>
+          </Data>
+          <Data name="Hub Captain">
+            <value/>
+          </Data>
+          <Data name="Email">
+            <value>MagnoliaEmerHub@gmail.com</value>
+          </Data>
+          <Data name="Phone">
+            <value/>
+          </Data>
+          <Data name="Website">
+            <value/>
+          </Data>
+          <Data name="X Coordinate">
+            <value/>
+          </Data>
+          <Data name="Y Coordinate">
+            <value/>
+          </Data>
+          <Data name="CERT Members">
+            <value/>
+          </Data>
+          <Data name="CERT Members 2">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -122.3910141,47.6404328,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Discovery Park Hub - possibly</name>
+        <description><![CDATA[description: <br>Hub Location: <br>Hub Captain: <br>Email: MagnoliaEmerHub@gmail.com<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: <br>CERT Members 2: ]]></description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value/>
+          </Data>
+          <Data name="Hub Location">
+            <value/>
+          </Data>
+          <Data name="Hub Captain">
+            <value/>
+          </Data>
+          <Data name="Email">
+            <value>MagnoliaEmerHub@gmail.com</value>
+          </Data>
+          <Data name="Phone">
+            <value/>
+          </Data>
+          <Data name="Website">
+            <value/>
+          </Data>
+          <Data name="X Coordinate">
+            <value/>
+          </Data>
+          <Data name="Y Coordinate">
+            <value/>
+          </Data>
+          <Data name="CERT Members">
+            <value/>
+          </Data>
+          <Data name="CERT Members 2">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -122.4081076,47.65418,0
+          </coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Central East Sector Hubs</name>
       <Placemark>
         <name>Madison Park Hub</name>
-        <description><![CDATA[description: Hub Location: 42nd Ave E and E Howe St<br>Hub Captain: Sarah Armstrong<br>Email: madparkhub@gmail.com <br>Phone: <br>Website: <br>X Coordinate: 47.635456<br>Y Coordinate: -122.278241<br>description: Box is located at the north side of tennis courts<br>CERT Members:<br>Hub Location: 42nd Ave E and E Howe St<br>Hub Captain: Sarah Armstrong<br>Email: madparkhub@gmail.com <br>Phone: <br>Website: https://seattleemergencyhubs.org/madisonpark/<br>X Coordinate: 47.635456<br>Y Coordinate: -122.278241<br>CERT Members: ]]></description>
+        <description><![CDATA[description: Hub Location: 42nd Ave E and E Howe St<br>Hub Captain: Dana Armstrong & Katrina Russell<br>Email: madparkhub@gmail.com <br>Phone: <br>Website: <br>X Coordinate: 47.635456<br>Y Coordinate: -122.278241<br>description: Box is located at the north side of tennis courts<br>CERT Members:<br>Hub Location: 42nd Ave E and E Howe St<br>Hub Captain: Sarah Armstrong<br>Email: madparkhub@gmail.com <br>Phone: <br>Website: https://seattleemergencyhubs.org/madisonpark/<br>X Coordinate: 47.635456<br>Y Coordinate: -122.278241<br>CERT Members: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
-            <value>Hub Location: 42nd Ave E and E Howe St
-Hub Captain: Sarah Armstrong
+            <value><![CDATA[Hub Location: 42nd Ave E and E Howe St
+Hub Captain: Dana Armstrong & Katrina Russell
 Email: madparkhub@gmail.com 
 Phone: 
 Website: 
 X Coordinate: 47.635456
 Y Coordinate: -122.278241
 description: Box is located at the north side of tennis courts
-CERT Members:</value>
+CERT Members:]]></value>
           </Data>
           <Data name="Hub Location">
             <value>42nd Ave E and E Howe St</value>
@@ -876,88 +918,6 @@ CERT Members:</value>
         <Point>
           <coordinates>
             -122.27835,47.635697,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Squire Park P-Patch</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 14th Ave & E Fir St<br><br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[14th Ave & E Fir St
-]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.31419,47.6026836,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Hawkins Gardens P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 504 M L King Jr Way<br><br><br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>504 M L King Jr Way
-
-</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.296649,47.6066857,0
           </coordinates>
         </Point>
       </Placemark>
@@ -1078,86 +1038,6 @@ CERT Members:</value>
         <Point>
           <coordinates>
             -122.3252895,47.6196171,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Thomas Street Gardens P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 1010 E Thomas St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>1010 E Thomas St</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3192552,47.6211,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Republican P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: E Republican St & 20th Ave E<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[E Republican St & 20th Ave E]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3060109,47.6232213,0
           </coordinates>
         </Point>
       </Placemark>
@@ -1330,7 +1210,7 @@ CERT Members:</value>
       <Placemark>
         <name>Epiphany Parish of Seattle Hub
 </name>
-        <description><![CDATA[description: Epiphany Parish of Seattle<br>Hub Location: Behind building at E Howell & 38th<br>Hub Captain: Bill Forbes<br><br>Email: emadronahub@gmail.com <br>Phone: <br>Website: https://seattleemergencyhubs.org/madrona/<br>X Coordinate: 47.617533<br>Y Coordinate: -122.285505<br>CERT Members: ]]></description>
+        <description><![CDATA[description: Epiphany Parish of Seattle<br>Hub Location: Behind building at E Howell & 38th<br>Hub Captain: Brad Wakeman & Michael Fraas<br>Email: emadronahub@gmail.com <br>Phone: <br>Website: https://seattleemergencyhubs.org/madrona/<br>X Coordinate: 47.617533<br>Y Coordinate: -122.285505<br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -1340,8 +1220,7 @@ CERT Members:</value>
             <value><![CDATA[Behind building at E Howell & 38th]]></value>
           </Data>
           <Data name="Hub Captain">
-            <value>Bill Forbes
-</value>
+            <value><![CDATA[Brad Wakeman & Michael Fraas]]></value>
           </Data>
           <Data name="Email">
             <value>emadronahub@gmail.com </value>
@@ -1529,14 +1408,14 @@ CERT Members:</value>
       </Placemark>
       <Placemark>
         <name>Garfield </name>
-        <description><![CDATA[description: This hub will be located near the Community Center & the High School, and is in the process of recruiting volunteers<br>Hub Location: To be determined<br>Hub Captain: Jessica Silverthorne<br>Email: Jessica.silverthorne@gmail.com<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
+        <description><![CDATA[description: Hub is  located in the faculty parking lot, north of the football field<br>Hub Location: East side of Garfield High School<br>Hub Captain: Jessica Silverthorne<br>Email: Jessica.silverthorne@gmail.com<br>Phone: <br>Website: https://seattleemergencyhubs.org/garfield/<br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
-            <value><![CDATA[This hub will be located near the Community Center & the High School, and is in the process of recruiting volunteers]]></value>
+            <value>Hub is  located in the faculty parking lot, north of the football field</value>
           </Data>
           <Data name="Hub Location">
-            <value>To be determined</value>
+            <value>East side of Garfield High School</value>
           </Data>
           <Data name="Hub Captain">
             <value>Jessica Silverthorne</value>
@@ -1548,7 +1427,7 @@ CERT Members:</value>
             <value/>
           </Data>
           <Data name="Website">
-            <value/>
+            <value>https://seattleemergencyhubs.org/garfield/</value>
           </Data>
           <Data name="X Coordinate">
             <value/>
@@ -1568,7 +1447,7 @@ CERT Members:</value>
       </Placemark>
       <Placemark>
         <name>Montlake Hub</name>
-        <description><![CDATA[description: Meet at the upper plaza of the Montlake Library<br>Hub Location: 2401 24th Ave E<br>Hub Captain: Kari McCroy<br>Email: montlakehub@gmail.com<br>Phone: <br>Website: https://www.montlake.net/emergency-hub <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
+        <description><![CDATA[description: Meet at the upper plaza of the Montlake Library<br>Hub Location: 2401 24th Ave E<br>Hub Captain: Kari McCroy<br>Email: MontlakeEmergencyHub@Montlake.net<br>Phone: <br>Website: https://www.montlake.net/emergency-hub <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -1581,7 +1460,7 @@ CERT Members:</value>
             <value>Kari McCroy</value>
           </Data>
           <Data name="Email">
-            <value>montlakehub@gmail.com</value>
+            <value>MontlakeEmergencyHub@Montlake.net</value>
           </Data>
           <Data name="Phone">
             <value/>
@@ -1902,88 +1781,6 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         </Point>
       </Placemark>
       <Placemark>
-        <name><![CDATA[Greg's Garden P-Patch
-]]></name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 14th Ave NW & NW 54th St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[14th Ave NW & NW 54th St]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3735175,47.667902,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Thyme Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 2855 NW 58th St<br>Hub Captain: Seattle Hubs Network<br><br>Email: info@seattleemergencyhubs.org<br><br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>2855 NW 58th St</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network
-</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org
-</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3952344,47.6707622,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Ballard P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 8527 25th Ave NW<br>Hub Captain: Seattle Hubs Network<br><br>Email: info@seattleemergencyhubs.org<br><br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
@@ -2026,22 +1823,22 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         </Point>
       </Placemark>
       <Placemark>
-        <name>Greenwood P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 343 NW 88th St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
+        <name>Licton Springs Hub</name>
+        <description><![CDATA[description: Meet at North Seattle College Flag Plaza<br>Hub Location: 9600 College Way N<br><br>Hub Captain: Kathleen Baden <br>Email: LictonSpringsHub@gmail.com<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
+            <value>Meet at North Seattle College Flag Plaza</value>
           </Data>
           <Data name="Hub Location">
-            <value>343 NW 88th St</value>
+            <value>9600 College Way N
+</value>
           </Data>
           <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
+            <value>Kathleen Baden </value>
           </Data>
           <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
+            <value>LictonSpringsHub@gmail.com</value>
           </Data>
           <Data name="Phone">
             <value/>
@@ -2061,47 +1858,7 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         </ExtendedData>
         <Point>
           <coordinates>
-            -122.3621034,47.6925819,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Licton Springs P-Patch </name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: College Way& 92nd St<br><br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[College Way& 92nd St
-]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3334922,47.6962181,0
+            -122.3345329,47.6991787,0
           </coordinates>
         </Point>
       </Placemark>
@@ -2143,47 +1900,6 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         <Point>
           <coordinates>
             -122.350755,47.7024854,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Haller Lake P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br><br>Hub Location: 13045 1st Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. 
-</value>
-          </Data>
-          <Data name="Hub Location">
-            <value>13045 1st Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3289107,47.7244535,0
           </coordinates>
         </Point>
       </Placemark>
@@ -2349,47 +2065,6 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         </Point>
       </Placemark>
       <Placemark>
-        <name>Fremont P-Patch
-</name>
-        <description><![CDATA[description: Fremont p-patch<br>Hub Location: 3935 Woodland Park Ave N<br>Hub Captain: Mary Hutchison<br>Email: FremontEmergencyHub@gmail.com<br><br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>Fremont p-patch</value>
-          </Data>
-          <Data name="Hub Location">
-            <value>3935 Woodland Park Ave N</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Mary Hutchison</value>
-          </Data>
-          <Data name="Email">
-            <value>FremontEmergencyHub@gmail.com
-</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3446696,47.655173,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Good Shepherd P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 4618 Bagley Ave N<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
@@ -2510,7 +2185,7 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
       </Placemark>
       <Placemark>
         <name>Phinney Neighborhood Center Hub</name>
-        <description><![CDATA[description: Phinney Neighborhood Center: 6532 Phinney Avenue North, Seattle, WA 98103 (Meeting Place: Phinney Center upper parking area)<br>Hub Location: 6532 Phinney Avenue North<br>Hub Captain: Jim Durand <br><br>Email: jimdurand22@gmail.com<br>Phone: 206-271-2754 <br><br>Website: https://seattleemergencyhubs.org/phinney/<br>X Coordinate: -122.3542753<br>Y Coordinate: 47.67660434<br>CERT Members: ]]></description>
+        <description><![CDATA[description: Phinney Neighborhood Center: 6532 Phinney Avenue North, Seattle, WA 98103 (Meeting Place: Phinney Center upper parking area)<br>Hub Location: 6532 Phinney Avenue North<br>Hub Captain: Jim Durand <br><br>Email: PhinneyHub@gmail.com<br>Phone: 206-271-2754 <br><br>Website: https://seattleemergencyhubs.org/phinney/<br>X Coordinate: -122.3542753<br>Y Coordinate: 47.67660434<br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -2524,7 +2199,7 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
 </value>
           </Data>
           <Data name="Email">
-            <value>jimdurand22@gmail.com</value>
+            <value>PhinneyHub@gmail.com</value>
           </Data>
           <Data name="Phone">
             <value>206-271-2754 
@@ -2670,45 +2345,6 @@ description: The Epic Life Church Networked Emergency Hub participates in schedu
         <Point>
           <coordinates>
             -122.368008,47.680495,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Hazel Heights P-Patch Community Gardens</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize.<br>Hub Location: Baker Ave NW & NW 42nd St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize.</value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[Baker Ave NW & NW 42nd St]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3592697,47.6578704,0
           </coordinates>
         </Point>
       </Placemark>
@@ -3055,86 +2691,6 @@ CERT Members:</value>
         </Polygon>
       </Placemark>
       <Placemark>
-        <name>University District P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 4009 8th Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>4009 8th Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3202195,47.656335,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Ravenna P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 5200 Ravenna Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>5200 Ravenna Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3038842,47.6665359,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Burke-Gilman Gardens P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: Sand Point Way NE & NE 52nd St<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
@@ -3171,126 +2727,6 @@ CERT Members:</value>
         <Point>
           <coordinates>
             -122.2808481,47.6668132,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Roosevelt P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 7012 12th Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>7012 12th Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3153848,47.6799277,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Picardo Farm P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 8040 25th Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>8040 25th Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.2998689,47.6875065,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Pinehurst P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 11525 12th Ave NE<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>11525 12th Ave NE</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3154417,47.7128827,0
           </coordinates>
         </Point>
       </Placemark>
@@ -3334,47 +2770,6 @@ CERT Members:</value>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Maple Leaf P-Patch
-</name>
-        <description><![CDATA[description: We need neighbors to take ownership of this site - or find a more suitable site in north Maple Leaf.<br>Hub Location: 5th Ave NE & NE 103rd St<br>Hub Captain: none<br>Email: MapleLeafHubs@gmail.com<br><br>Phone: <br>Website: https://seattleemergencyhubs.org/maple-leaf/<br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>We need neighbors to take ownership of this site - or find a more suitable site in north Maple Leaf.</value>
-          </Data>
-          <Data name="Hub Location">
-            <value><![CDATA[5th Ave NE & NE 103rd St]]></value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>none</value>
-          </Data>
-          <Data name="Email">
-            <value>MapleLeafHubs@gmail.com
-</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value>https://seattleemergencyhubs.org/maple-leaf/</value>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3223098,47.703151,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Meadowbrook</name>
         <description><![CDATA[description: Meadowbrook at NE 100th Street and 32nd Ave NE100th <br>Hub Location: NE Corner of Maple Leaf Lutheran Parking Lot<br>Hub Captain: We are looking for a new Hub Captain, please contact us if you are interested in learning more<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Website: https://meadowbrook.cc/amenities-facilities/emergency-hub/<br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
@@ -3414,7 +2809,7 @@ CERT Members:</value>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Windermere North Sand Point Hub
+        <name>Windermere North Hub
 </name>
         <description><![CDATA[description: Hub at east part of SPLC parking lot, near Archive fence <br>Hub Location: 5801 Sand Point Way NE<br>Hub Captain: Gabrielle Gerhard<br><br>Email: windermere.north.comm.assoc@gmail.com<br>Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
         <styleUrl>#icon-1899-DB4436</styleUrl>
@@ -3858,55 +3253,6 @@ Y Coordinate: 47.642796
         </Point>
       </Placemark>
       <Placemark>
-        <name>Eastlake P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: 2900 Fairview Ave E<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Co-Captain: <br>Co-Captain Email: <br>Co-Captain Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location">
-            <value>2900 Fairview Ave E</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Co-Captain">
-            <value/>
-          </Data>
-          <Data name="Co-Captain Email">
-            <value/>
-          </Data>
-          <Data name="Co-Captain Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3249219,47.6476561,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Cascade P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location: Thomas St & Minor Ave N<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Co-Captain: <br>Co-Captain Email: <br>Co-Captain Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
@@ -4007,54 +3353,6 @@ Y Coordinate: 47.642796
           </coordinates>
         </Point>
       </Placemark>
-      <Placemark>
-        <name>Danny Woo Community Garden</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize.<br>Hub Location: 221 6th Ave<br>Hub Captain: Seattle Hubs Network<br>Email: info@seattleemergencyhubs.org<br>Phone: <br>Co-Captain: <br>Co-Captain Email: <br>Co-Captain Phone: <br>Website: <br>X Coordinate: <br>Y Coordinate: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize.</value>
-          </Data>
-          <Data name="Hub Location">
-            <value>221 6th Ave</value>
-          </Data>
-          <Data name="Hub Captain">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone">
-            <value/>
-          </Data>
-          <Data name="Co-Captain">
-            <value/>
-          </Data>
-          <Data name="Co-Captain Email">
-            <value/>
-          </Data>
-          <Data name="Co-Captain Phone">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinate">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3251009,47.6004351,0
-          </coordinates>
-        </Point>
-      </Placemark>
     </Folder>
     <Folder>
       <name>South West Sector Hubs</name>
@@ -4094,7 +3392,7 @@ Y Coordinate: 47.642796
         </ExtendedData>
         <Point>
           <coordinates>
-            -122.407914,47.578053,0
+            -122.40734,47.5791314,0
           </coordinates>
         </Point>
       </Placemark>
@@ -4427,7 +3725,7 @@ Y Coordinate: 47.642796
       <Placemark>
         <name>South West ACS Sector</name>
         <description><![CDATA[description: Hub Location:: <br>Hub Captain:: <br>Email:: <br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: <br>description: An ACS Sector is one of 7 geographic areas in Seattle where amateur radio operators are positioned to provide emergency communications between the community and the Seattle Emergency Operations Center. If you would like to learn more about the Seattle Auxiliary Communications Service, visit our website www.seattleACS.org or email seattleacs1@gmail.com.<br>Hub Location:: <br>Hub Captain:: <br>Email:: <br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: ]]></description>
-        <styleUrl>#poly-CDDC39-3000-22</styleUrl>
+        <styleUrl>#poly-CDDC39-1392-0</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value>Hub Location:: 
@@ -4735,46 +4033,6 @@ Meet by the blue box in the parking lot</value>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Longfellow Creek P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: SW Thistle St & 25th Ave SW<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value><![CDATA[SW Thistle St & 25th Ave SW]]></value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinates:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinates">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3644906,47.5282744,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Solstice P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 7400 Fauntleroy Way SW<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: ]]></description>
@@ -4815,88 +4073,8 @@ Meet by the blue box in the parking lot</value>
         </Point>
       </Placemark>
       <Placemark>
-        <name>High Point Commons Park P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: SW Graham St & 32nd Ave S<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value><![CDATA[SW Graham St & 32nd Ave S]]></value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinates:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinates">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3725636,47.5467077,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>High Point Juneau Garden P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 23rd Ave SW & SW Juneau St<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website: <br>X Coordinates:: <br>Y Coordinates: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value><![CDATA[23rd Ave SW & SW Juneau St]]></value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website">
-            <value/>
-          </Data>
-          <Data name="X Coordinates:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinates">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.3733859,47.5501551,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Hiawatha Playfield/Community Center (Admiral Hub)</name>
-        <description><![CDATA[description: Hub Location:: in the Southwest corner of the park, by the baseball home plate<br><br><br>Hub Location:: At California Ave SW &; SW Lander St, - in the Southwest corner of the park, by the baseball home plate<br>Hub Captain:: Dana Williams<br>Email:: cp361@yahoo.com<br><br><br>Phone:: <br>Website: https://seattleemergencyhubs.org/west-seattle/<br>X Coordinates:: -122.385363<br>Y Coordinates: 47.578226<br>CERT Members: ]]></description>
+        <description><![CDATA[description: Hub Location:: in the Southwest corner of the park, by the baseball home plate<br><br><br>Hub Location:: At California Ave SW &; SW Lander St, - in the Southwest corner of the park, by the baseball home plate<br>Hub Captain:: We need a new leader, please contact the Hub network at Info@seattleemergencyhubs.org if you are interested in learning more<br>Email:: <br>Phone:: <br>Website: https://seattleemergencyhubs.org/west-seattle/<br>X Coordinates:: -122.385363<br>Y Coordinates: 47.578226<br>CERT Members: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -4908,12 +4086,10 @@ Meet by the blue box in the parking lot</value>
             <value><![CDATA[At California Ave SW &; SW Lander St, - in the Southwest corner of the park, by the baseball home plate]]></value>
           </Data>
           <Data name="Hub Captain:">
-            <value>Dana Williams</value>
+            <value>We need a new leader, please contact the Hub network at Info@seattleemergencyhubs.org if you are interested in learning more</value>
           </Data>
           <Data name="Email:">
-            <value>cp361@yahoo.com
-
-</value>
+            <value/>
           </Data>
           <Data name="Phone:">
             <value/>
@@ -5061,7 +4237,7 @@ Meet by the blue box in the parking lot</value>
       <name>South East Sector Hubs</name>
       <Placemark>
         <name>Beacon Food Forest</name>
-        <description><![CDATA[description: This location is now actively reorganizing!  Contact us to learn how got get involved<br>Hub Location:: 15th Ave S and S Dakota St<br>Hub Captain:: Rachael White<br>Email:: rwhite_1st@yahoo.com<br>Phone:: <br>Website:: <br>X Coordinate:: -122.312841<br>Y Coordinate:: 47.5678221<br>CERT Members: ]]></description>
+        <description><![CDATA[description: This location is now actively reorganizing!  Contact us to learn how got get involved<br>Hub Location:: 15th Ave S and S Dakota St<br>Hub Captain:: Rachael White<br>Email:: BeaconFoodForestEmergencyHub@gmail.com<br>Phone:: .<br>Website:: https://www.seattleparksfoundation.org/project/beacon-food-forest-emergency-hub/<br>X Coordinate:: -122.312841<br>Y Coordinate:: 47.5678221<br>CERT Members: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -5074,13 +4250,13 @@ Meet by the blue box in the parking lot</value>
             <value>Rachael White</value>
           </Data>
           <Data name="Email:">
-            <value>rwhite_1st@yahoo.com</value>
+            <value>BeaconFoodForestEmergencyHub@gmail.com</value>
           </Data>
           <Data name="Phone:">
-            <value/>
+            <value>.</value>
           </Data>
           <Data name="Website:">
-            <value/>
+            <value>https://www.seattleparksfoundation.org/project/beacon-food-forest-emergency-hub/</value>
           </Data>
           <Data name="X Coordinate:">
             <value>-122.312841</value>
@@ -5219,7 +4395,7 @@ Meet by the blue box in the parking lot</value>
       </Placemark>
       <Placemark>
         <name>Lakewood Seward Park</name>
-        <description><![CDATA[description: Lakewood Seward Park Community Club - 4916 S. Angeline Street<br><br>Hub Location:: Lakewood Seward Park Community Club - 4916 S. Angeline Street<br>Hub Captain:: Linda Norlen / David Wright<br>Email:: LSPCCHub@gmail.com<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
+        <description><![CDATA[description: Lakewood Seward Park Community Club - 4916 S. Angeline Street<br><br>Hub Location:: Lakewood Seward Park Community Club - 4916 S. Angeline Street<br>Hub Captain:: Linda Norlen / David Wright<br>Email:: LSPCCHub@gmail.com<br>Phone:: <br>Website:: https://www.lspcc.org/emergency-hub/<br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -5239,7 +4415,7 @@ Meet by the blue box in the parking lot</value>
             <value/>
           </Data>
           <Data name="Website:">
-            <value/>
+            <value>https://www.lspcc.org/emergency-hub/</value>
           </Data>
           <Data name="X Coordinate:">
             <value/>
@@ -5565,7 +4741,7 @@ CERT Members:</value>
       </Placemark>
       <Placemark>
         <name>Rainier Beach Community Club - VFW Hall</name>
-        <description><![CDATA[description: <br>Hub Location:: 6038 S. Pilgrim<br>Hub Captain:: Ron Angeles<br>Email:: ranestoba@comcast.net<br>Phone:: 206-721-5326 and 206-351-0813<br>Website:: <br>X Coordinate:: -122.257313<br>Y Coordinate:: 47.515449<br>CERT Members: ]]></description>
+        <description><![CDATA[description: <br>Hub Location:: 6038 S. Pilgrim<br>Hub Captain:: Ron Angeles<br>Email:: ranestoba@comcast.net<br>Phone:: 206-721-5326 and 206-351-0813<br>Website:: https://seattleemergencyhubs.org/rainier-beach/<br>X Coordinate:: -122.257313<br>Y Coordinate:: 47.515449<br>CERT Members: ]]></description>
         <styleUrl>#icon-503-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -5584,7 +4760,7 @@ CERT Members:</value>
             <value>206-721-5326 and 206-351-0813</value>
           </Data>
           <Data name="Website:">
-            <value/>
+            <value>https://seattleemergencyhubs.org/rainier-beach/</value>
           </Data>
           <Data name="X Coordinate:">
             <value>-122.257313</value>
@@ -5685,46 +4861,6 @@ CERT Members:</value>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Oxbow Park P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 6400 Corson Ave S<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value>6400 Corson Ave S</value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website:">
-            <value/>
-          </Data>
-          <Data name="X Coordinate:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate:">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.321719,47.5454392,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Rainier Vista Snoqualmie P-Patch
 </name>
         <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 4522 29th Ave S<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
@@ -5761,127 +4897,6 @@ CERT Members:</value>
         <Point>
           <coordinates>
             -122.294872,47.5612503,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Estelle Street P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 3400 Mt Rainier Dr S<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value>3400 Mt Rainier Dr S</value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website:">
-            <value/>
-          </Data>
-          <Data name="X Coordinate:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate:">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.2847897,47.5747773,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Hillside Garden P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: Martin Luther King Jr Way S & S McClellan St<br>Hub Captain:: Seattle Hubs Network<br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value><![CDATA[Martin Luther King Jr Way S & S McClellan St]]></value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website:">
-            <value/>
-          </Data>
-          <Data name="X Coordinate:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate:">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.2961658,47.5783534,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Colman Park P-Patch
-</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize. <br>Hub Location:: 1728  32nd Ave S<br>Hub Captain:: Seattle Hubs Network<br><br>Email:: info@seattleemergencyhubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize. </value>
-          </Data>
-          <Data name="Hub Location:">
-            <value>1728  32nd Ave S</value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hubs Network
-</value>
-          </Data>
-          <Data name="Email:">
-            <value>info@seattleemergencyhubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website:">
-            <value/>
-          </Data>
-          <Data name="X Coordinate:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate:">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.2914782,47.5873013,0
           </coordinates>
         </Point>
       </Placemark>
@@ -6046,45 +5061,6 @@ CERT Members:</value>
         <Point>
           <coordinates>
             -122.2883777,47.5793807,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Courtland Place P-Patch</name>
-        <description><![CDATA[description: This location does not have an active volunteer group, please contact us if you would like to help organize.<br>Hub Location:: 3600 36th Ave South<br>Hub Captain:: Seattle Hub Network<br>Email:: Info@SeattleEmergencyHubs.org<br>Phone:: <br>Website:: <br>X Coordinate:: <br>Y Coordinate:: <br>CERT Members: ]]></description>
-        <styleUrl>#icon-1899-DB4436</styleUrl>
-        <ExtendedData>
-          <Data name="description">
-            <value>This location does not have an active volunteer group, please contact us if you would like to help organize.</value>
-          </Data>
-          <Data name="Hub Location:">
-            <value>3600 36th Ave South</value>
-          </Data>
-          <Data name="Hub Captain:">
-            <value>Seattle Hub Network</value>
-          </Data>
-          <Data name="Email:">
-            <value>Info@SeattleEmergencyHubs.org</value>
-          </Data>
-          <Data name="Phone:">
-            <value/>
-          </Data>
-          <Data name="Website:">
-            <value/>
-          </Data>
-          <Data name="X Coordinate:">
-            <value/>
-          </Data>
-          <Data name="Y Coordinate:">
-            <value/>
-          </Data>
-          <Data name="CERT Members">
-            <value/>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>
-            -122.2885553,47.5715761,0
           </coordinates>
         </Point>
       </Placemark>
@@ -10593,7 +9569,7 @@ Single family homes. Most have natural gas to the house.</value>
       <name>CERT / Trained in Disaster Skills</name>
       <Placemark>
         <name>North West Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Colin Getty (98107)<br><br><br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Colin Getty (98107)<br>Email:: cegetty@gmail.com<br>Phone Number:: 206-390-5224<br>CERT Member 2: Amanda Page<br><br>Email 2:: amandaofpage@gmail.com<br>Phone Number 2:: <br>CERT Member 3: Carl Leon (98177)<br>Email 3:: carl@n7kuw.com<br>Phone Number 3: <br>CERT Member 4: Shary Flenniken<br>Email 4: slavetoherpets@msn.com<br>Phone Number 4: 206-283-9435<br>CERT Member 5: Angela Pogue (98177)<br><br>Email 5: Valkyrie@swordgrrl.com<br>Phone Number 5: <br>CERT Member 6:: Corrie Prasek<br><br>Email 6:: corrieprasek@gmail.com<br>Phone Number 6:: 206-914-0001<br>CERT Member 7: JoJean Peters<br>Email 7: msjjpeters@gmail.com<br>Phone Number 7: 206-235-5248<br>CERT Member 8: David Wilma (Seattle ACS, GMRS Radio)<br>Email 8: DavidWilma@comcast.net<br>Phone Number 8: 206-354-7078<br>CERT Member 9: Ezra Citron<br>Email 9: citron.ezra@gmail.com<br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Colin Getty (98107)<br><br><br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Colin Getty (98107)<br>Email:: cegetty@gmail.com<br>Phone Number:: 206-390-5224<br>CERT Member 2: Amanda Page<br><br>Email 2:: amandaofpage@gmail.com<br>Phone Number 2:: <br>CERT Member 3: Carl Leon (98177)<br>Email 3:: carl@n7kuw.com<br>Phone Number 3: <br>CERT Member 4: Shary Flenniken<br>Email 4: slavetoherpets@msn.com<br>Phone Number 4: 206-283-9435<br>CERT Member 5: Angela Pogue (98177)<br><br>Email 5: Valkyrie@swordgrrl.com<br>Phone Number 5: <br>CERT Member 6:: Corrie Prasek<br><br>Email 6:: corrieprasek@gmail.com<br>Phone Number 6:: 206-914-0001<br>CERT Member 7: JoJean Peters<br>Email 7: msjjpeters@gmail.com<br>Phone Number 7: 206-235-5248<br>CERT Member 8: David Wilma (Seattle ACS, GMRS Radio)<br>Email 8: DavidWilma@comcast.net<br>Phone Number 8: 206-354-7078<br>CERT Member 9: Ezra Citron<br>Email 9: citron.ezra@gmail.com<br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -10690,7 +9666,7 @@ CERT Member: Colin Getty (98107)
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10701,7 +9677,7 @@ CERT Member: Colin Getty (98107)
       </Placemark>
       <Placemark>
         <name>North East Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Pelton Johnson, AIA (Lake City Hub)<br><br>Email:: brian@brianjohnsonaia.com<br>Phone Number:: 206-850-3163<br>Disaster Skills Trained: <br>DST Email:: <br>DST-Phone: <br>CERT Member 2: Matt Blackmore (98125)<br><br>Email 2:: matt@blackmore.com<br>Phone Number 2:: 206-579-5414<br>CERT Member 3: Bill Fredericks (Lake Forrest Park - 98155)<br><br>Email 3:: billf@uw.edu<br>Phone Number 3: 206-819-2409<br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Pelton Johnson, AIA (Lake City Hub)<br>Email:: brian@brianjohnsonaia.com<br>Phone Number:: 206-850-3163<br>CERT Member 2: Matt Blackmore (98125)<br>Email 2:: matt@blackmore.com<br>Phone Number 2:: 206-579-5414<br>CERT Member 3: Bill Fredericks (Lake Forrest Park - 98155)<br>Email 3:: billf@uw.edu<br>Phone Number 3: 206-819-2409<br>CERT Member 4: Ed Mayer<br>Email 4: edmayer56@gmail.com<br>Phone Number 4: 206-724-8590<br>CERT Member 5: Courtney Bell<br><br>Email 5: courmey@gmail.com<br>Phone Number 5: <br>CERT Member 6:: Lee Fletcher-McGookin<br>Email 6:: Lefmcg@gmail.com<br>Phone Number 6:: 314-614-4201<br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Pelton Johnson, AIA (Lake City Hub)<br><br>Email:: brian@brianjohnsonaia.com<br>Phone Number:: 206-850-3163<br>Disaster Skills Trained: <br>DST Email:: <br>DST-Phone: <br>CERT Member 2: Matt Blackmore (98125)<br><br>Email 2:: matt@blackmore.com<br>Phone Number 2:: 206-579-5414<br>CERT Member 3: Bill Fredericks (Lake Forrest Park - 98155)<br><br>Email 3:: billf@uw.edu<br>Phone Number 3: 206-819-2409<br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Pelton Johnson, AIA (Lake City Hub)<br>Email:: brian@brianjohnsonaia.com<br>Phone Number:: 206-850-3163<br>CERT Member 2: Matt Blackmore (98125)<br>Email 2:: matt@blackmore.com<br>Phone Number 2:: 206-579-5414<br>CERT Member 3: Bill Fredericks (Lake Forrest Park - 98155)<br>Email 3:: billf@uw.edu<br>Phone Number 3: 206-819-2409<br>CERT Member 4: Ed Mayer<br>Email 4: edmayer56@gmail.com<br>Phone Number 4: 206-724-8590<br>CERT Member 5: Courtney Bell<br><br>Email 5: courmey@gmail.com<br>Phone Number 5: <br>CERT Member 6:: Lee Fletcher-McGookin<br>Email 6:: Lefmcg@gmail.com<br>Phone Number 6:: 314-614-4201<br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -10814,7 +9790,7 @@ Phone Number 5:</value>
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10825,7 +9801,7 @@ Phone Number 5:</value>
       </Placemark>
       <Placemark>
         <name>Central Core Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: Description: CERT & DRT individuals are skill trained and in this Sector.<br>CERT Mbr: JoJean Peters<br>Email: msjjpeters@gmail.com<br>Phone: 206-235-5248<br>CERT Mbr 2: David Wilma (Seattle ACS, GMRS Radio)<br>Email: DavidWilma@comcast.net<br>Phone: 206-354-7078<br>CERT Mbr 3: <br>Email:<br>Phone: <br>CERT Mbr 4: <br>Email: <br>Phone: <br>CERT Mbr 5: <br>Email: <br>Phone:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Ronald Crawford<br><br>Email:: rpcinsea@gmail.com<br>Phone Number:: 904-903-6172<br>CERT Member 2: <br>Email 2:: <br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: Description: CERT & DRT individuals are skill trained and in this Sector.<br>CERT Mbr: JoJean Peters<br>Email: msjjpeters@gmail.com<br>Phone: 206-235-5248<br>CERT Mbr 2: David Wilma (Seattle ACS, GMRS Radio)<br>Email: DavidWilma@comcast.net<br>Phone: 206-354-7078<br>CERT Mbr 3: <br>Email:<br>Phone: <br>CERT Mbr 4: <br>Email: <br>Phone: <br>CERT Mbr 5: <br>Email: <br>Phone:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Ronald Crawford<br><br>Email:: rpcinsea@gmail.com<br>Phone Number:: 904-903-6172<br>CERT Member 2: <br>Email 2:: <br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -10932,7 +9908,7 @@ Phone:]]></value>
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -10943,7 +9919,7 @@ Phone:]]></value>
       </Placemark>
       <Placemark>
         <name>Central East Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: <br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Sollom<br>Email:: s8ronin@gmail.com<br>Phone Number:: <br>CERT Member 2: Jessica Coleman (98101)<br>Email 2:: jsroder@gmail.com<br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: <br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Brian Sollom<br>Email:: s8ronin@gmail.com<br>Phone Number:: <br>CERT Member 2: Jessica Coleman (98101)<br>Email 2:: jsroder@gmail.com<br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -11034,7 +10010,7 @@ Phone:]]></value>
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11045,7 +10021,7 @@ Phone:]]></value>
       </Placemark>
       <Placemark>
         <name>South West Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Kati Davich (Morgan Junction Hub)<br>Email:: kati.davich@gmail.com<br>Phone Number:: <br>Disaster Skills Trained: <br>DST Email:: <br>DST-Phone: <br>CERT Member 2: Emily Brown (Fauntleroy Hub)<br>Email 2:: Emilyb210@live.com<br>Phone Number 2:: 360-252-0667<br>CERT Member 3: Michael Case (Olympic Heights Hub)<br>Email 3:: michaeljcase@gmail.com<br>Phone Number 3: 206-913-1326<br>CERT Member 4: Amy VanderZanden (High Point Hub)<br>Email 4: amyvdzd@gmail.com<br>Phone Number 4: 360-991-6608<br>CERT Member 5: Jay McNally<br>Email 5: Newcarissa@gmail.com<br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Kati Davich (Morgan Junction Hub)<br>Email:: kati.davich@gmail.com<br>Phone Number:: <br>CERT Member 2: Emily Brown (Fauntleroy Hub)<br>Email 2:: Emilyb210@live.com<br>Phone Number 2:: 360-252-0667<br>CERT Member 3: Michael Case (Olympic Heights Hub)<br>Email 3:: michaeljcase@gmail.com<br>Phone Number 3: 206-913-1326<br>CERT Member 4: Amy VanderZanden (High Point Hub)<br>Email 4: amyvdzd@gmail.com<br>Phone Number 4: 360-991-6608<br>CERT Member 5: Jay McNally<br>Email 5: Newcarissa@gmail.com<br>Phone Number 5: <br>CERT Member 6:: Julie Neilson<br><br>Email 6:: julie.neilson@hotmail.com<br>Phone Number 6:: 206-941-5683<br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Kati Davich (Morgan Junction Hub)<br>Email:: kati.davich@gmail.com<br>Phone Number:: <br>Disaster Skills Trained: <br>DST Email:: <br>DST-Phone: <br>CERT Member 2: Emily Brown (Fauntleroy Hub)<br>Email 2:: Emilyb210@live.com<br>Phone Number 2:: 360-252-0667<br>CERT Member 3: Michael Case (Olympic Heights Hub)<br>Email 3:: michaeljcase@gmail.com<br>Phone Number 3: 206-913-1326<br>CERT Member 4: Amy VanderZanden (High Point Hub)<br>Email 4: amyvdzd@gmail.com<br>Phone Number 4: 360-991-6608<br>CERT Member 5: Jay McNally<br>Email 5: Newcarissa@gmail.com<br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Kati Davich (Morgan Junction Hub)<br>Email:: kati.davich@gmail.com<br>Phone Number:: <br>CERT Member 2: Emily Brown (Fauntleroy Hub)<br>Email 2:: Emilyb210@live.com<br>Phone Number 2:: 360-252-0667<br>CERT Member 3: Michael Case (Olympic Heights Hub)<br>Email 3:: michaeljcase@gmail.com<br>Phone Number 3: 206-913-1326<br>CERT Member 4: Amy VanderZanden (High Point Hub)<br>Email 4: amyvdzd@gmail.com<br>Phone Number 4: 360-991-6608<br>CERT Member 5: Jay McNally<br>Email 5: Newcarissa@gmail.com<br>Phone Number 5: <br>CERT Member 6:: Julie Neilson<br><br>Email 6:: julie.neilson@hotmail.com<br>Phone Number 6:: 206-941-5683<br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -11155,7 +10131,7 @@ Phone Number 5:</value>
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -11166,7 +10142,7 @@ Phone Number 5:</value>
       </Placemark>
       <Placemark>
         <name>South East Sector CERT</name>
-        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Thien Phan<br><br>Email:: minhthienq3@gmail.com<br>Phone Number:: 206-617-3335<br><br>DST Email:: <br>DST-Phone: <br>CERT Member 2: <br>Email 2:: <br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Thien Phan<br>Email:: minhthienq3@gmail.com<br>Phone Number:: 206-617-3335<br>CERT Member 2: Valerie Sloane<br><br>Email 2:: vcsloane@rockisland.com<br>Phone Number 2:: 206-722-2770<br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
+        <description><![CDATA[<img src="https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw" height="200" width="auto" /><br><br>description: Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Thien Phan<br><br>Email:: minhthienq3@gmail.com<br>Phone Number:: 206-617-3335<br><br>DST Email:: <br>DST-Phone: <br>CERT Member 2: <br>Email 2:: <br>Phone Number 2:: <br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5:<br>Description: Certified Emergency Response Team (CERT) Members and Disaster Trained individuals listed below live in this Sector and are associated with their nearest Hub or by neighborhood.<br>CERT Member: Thien Phan<br>Email:: minhthienq3@gmail.com<br>Phone Number:: 206-617-3335<br>CERT Member 2: Valerie Sloane<br><br>Email 2:: vcsloane@rockisland.com<br>Phone Number 2:: 206-722-2770<br>CERT Member 3: <br>Email 3:: <br>Phone Number 3: <br>CERT Member 4: <br>Email 4: <br>Phone Number 4: <br>CERT Member 5: <br>Email 5: <br>Phone Number 5: <br>CERT Member 6:: <br>Email 6:: <br>Phone Number 6:: <br>CERT Member 7: <br>Email 7: <br>Phone Number 7: <br>CERT Member 8: <br>Email 8: <br>Phone Number 8: <br>CERT Member 9: <br>Email 9: <br>Phone Number 9: ]]></description>
         <styleUrl>#icon-959-DB4436</styleUrl>
         <ExtendedData>
           <Data name="description">
@@ -11277,7 +10253,7 @@ Phone Number 5:</value>
             <value/>
           </Data>
           <Data name="gx_media_links">
-            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4udZmDjzJfddNbI5Z7QqOrxs6TsxfU_kd0HxpGaw64MGmDQGtvbGcYWL9Zy2fKEwgwWh-wP73up4LQZRKaCdsvc5wP33ry3KapH9ESFZ3inbgRaNVUPn5Q_iesCnUewU2O9yEJAzd_bqrpIlFEG-EeaVQcrEVSe353M6fbnYZdAVjywZWUPYHS2cfLFN7rQUHmIwT0pQu9icuSfLStcONPLRkel65XBSHwuvv1poxNZThgSw</value>
+            <value>https://lh3.googleusercontent.com/umsh/AN6v0v4jIgwAwOff76EAdv3DB6DZH_9Z6MVGQDrG_yMFy5HnclC-qom2KF-esDBuFRriiKBRiQSdTvoN-YqTmMk8L4Z-cN3oedYUqt0c89Po8Wf5d4A7PvOcs9twk-atGpYC23VGlC7MMcIuE-NsTG2NptmsAvv5fuYajkj_kMkcRDVHiq2QTAOjxcYF1BJ65y9uh-NfFDTs9K0-jGAdgOzy9XiDdzLhidebet-Ql3jqucTNA4I8bw</value>
           </Data>
         </ExtendedData>
         <Point>
