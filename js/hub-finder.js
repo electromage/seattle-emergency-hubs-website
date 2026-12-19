@@ -69,20 +69,27 @@
       margin-bottom: 0.6rem;
     }
     .search-row { display: flex; gap: 0.6rem; }
+    /* The input and the locate icon inside its right end. */
+    .input-wrap { flex: 1; position: relative; display: flex; }
     .search-row input {
       flex: 1;
-      padding: 0.7rem 1rem;
+      min-width: 0;
+      padding: 0.7rem 2.9rem 0.7rem 1rem;
       border: 2px solid var(--border);
       border-radius: 7px;
       font-size: 1rem;
+      font-family: inherit;
+      /* Set both, or the browser's white field shows through in dark mode. */
+      background: var(--white);
       color: var(--text);
       transition: border-color 0.15s;
     }
+    .search-row input::placeholder { color: var(--muted); opacity: 1; }
     .search-row input:focus { outline: none; border-color: var(--blue); }
     .search-row button {
       padding: 0.7rem 1.4rem;
       background: var(--navy);
-      color: #fff;
+      color: var(--color-on-brand, #fff);
       border: none;
       border-radius: 7px;
       font-size: 0.95rem;
@@ -93,16 +100,35 @@
     }
     .search-row button:hover   { background: var(--blue); }
     .search-row button:active  { background: var(--navy); }
-    .search-row button:disabled { background: var(--muted); cursor: not-allowed; }
-    .btn-geo {
+    /* Grey until there's an address to search for (and while searching). */
+    .search-row button:disabled { background: var(--border); color: var(--muted); cursor: not-allowed; }
+
+    /* Locate: a target icon inside the right end of the address box. */
+    .search-row .btn-locate {
+      position: absolute;
+      right: 0.45rem;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      padding: 0;
+      border-radius: 50%;
       background: transparent;
-      color: var(--navy);
-      border: 2px solid var(--navy);
-      padding: 0.6rem 1rem;
+      color: var(--muted);
     }
-    .btn-geo:hover   { background: var(--navy) !important; color: #fff; }
-    .btn-geo:active  { background: var(--navy) !important; }
-    .btn-geo:disabled { border-color: var(--muted); color: var(--muted); background: transparent !important; cursor: not-allowed; }
+    .search-row .btn-locate svg { width: 1.3rem; height: 1.3rem; }
+    .search-row .btn-locate:hover,
+    .search-row .btn-locate:focus-visible { color: var(--blue); background: var(--bg); }
+    .search-row .btn-locate:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+    .search-row .btn-locate:disabled { background: transparent; color: var(--border); }
+    .search-row .btn-locate.locating svg { animation: hf-pulse 1s ease-in-out infinite; }
+    @keyframes hf-pulse { 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .search-row .btn-locate.locating svg { animation: none; }
+    }
     .geo-note {
       margin-top: 0.55rem;
       font-size: 0.8rem;
@@ -337,11 +363,21 @@
         <div class="card">
           <label class="search-label" for="address-input">Your address</label>
           <div class="search-row">
-            <input id="address-input" type="text"
-                   placeholder="123 Main St, Seattle, WA"
-                   autocomplete="off" autocorrect="off" spellcheck="false">
-            <button id="search-btn">Find My Hub</button>
-            <button id="geo-btn" class="btn-geo" title="Use my current location">Locate Me</button>
+            <div class="input-wrap">
+              <input id="address-input" type="text"
+                     placeholder="123 Main St, Seattle, WA"
+                     autocomplete="off" autocorrect="off" spellcheck="false">
+              <button id="geo-btn" class="btn-locate" type="button"
+                      title="Use my current location" aria-label="Use my current location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="7"/>
+                  <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>
+                  <path d="M12 1.5V5M12 19v3.5M1.5 12H5M19 12h3.5"/>
+                </svg>
+              </button>
+            </div>
+            <button id="search-btn" type="button" disabled>Find My Hub</button>
           </div>
           <p id="geo-note" class="geo-note hidden">GPS location may not be exact &mdash; please verify your address above before relying on these results.</p>
         </div>
@@ -413,7 +449,7 @@
           <h3>Google Maps</h3>
           <p>Address lookups, autocomplete suggestions, map display, and reverse-geocoding are handled by the <a href="https://developers.google.com/maps" target="_blank" rel="noopener">Google Maps Platform</a>, subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Google may receive the addresses or coordinates you search in order to return results.</p>
           <h3>Location data</h3>
-          <p>If you use the "Locate Me" button, your browser will ask for permission before sharing your device location. Your coordinates are sent only to Google's Geocoding API to produce a readable address label; they are not stored by this server.</p>
+          <p>If you use the location button (the target icon in the address box), your browser will ask for permission before sharing your device location. Your coordinates are sent only to Google's Geocoding API to produce a readable address label; they are not stored by this server.</p>
           <h3>Hub contact information</h3>
           <p>Hub names, addresses, and captain contact details are loaded from a publicly maintained KML file hosted by Seattle Emergency Hubs Network. Questions about that data should be directed to <a href="https://seattleemergencyhubs.org" target="_blank" rel="noopener">seattleemergencyhubs.org</a>.</p>
           <h3>Open source</h3>
@@ -471,6 +507,7 @@
       this.$('error-msg').textContent = message + ' Configure this page with a valid key, then reload.';
       this.$('error-section').classList.remove('hidden');
       this.$('loading').classList.add('hidden');
+      this._fatal = true;
       this.$('search-btn').disabled = true;
       this.$('geo-btn').disabled = true;
     }
@@ -505,7 +542,7 @@
         new google.maps.Geocoder().geocode({ location: { lat, lng } }, (results, status) => {
           this._setLoading(false);
           const label = (status === 'OK' && results[0]) ? results[0].formatted_address : 'Selected location';
-          this.$('address-input').value = label;
+          this._setAddress(label);
           this.$('geo-note').classList.add('hidden');
           this._processSearch(lat, lng, label);
         });
@@ -536,6 +573,8 @@
       });
 
       this.$('search-btn').addEventListener('click',  () => this._handleSearch());
+      this.$('address-input').addEventListener('input', () => this._syncSearchButton());
+      this._syncSearchButton();
       this.$('address-input').addEventListener('keydown', e => {
         if (e.key === 'Enter') this._handleSearch();
       });
@@ -548,14 +587,16 @@
           this._setLoading(true);
           this._hideError();
           geoBtn.disabled = true;
+          geoBtn.classList.add('locating');
           navigator.geolocation.getCurrentPosition(
             pos => {
               this._setLoading(false);
               geoBtn.disabled = false;
+              geoBtn.classList.remove('locating');
               const { latitude: lat, longitude: lng } = pos.coords;
               new google.maps.Geocoder().geocode({ location: { lat, lng } }, (results, status) => {
                 const label = (status === 'OK' && results[0]) ? results[0].formatted_address : 'Your location';
-                this.$('address-input').value = label;
+                this._setAddress(label);
                 this.$('geo-note').classList.remove('hidden');
                 this._processSearch(lat, lng, label);
               });
@@ -563,6 +604,7 @@
             () => {
               this._setLoading(false);
               geoBtn.disabled = false;
+              geoBtn.classList.remove('locating');
               this._showError('Location access was denied or is unavailable on this device.');
             },
             { timeout: 10000 }
@@ -875,8 +917,20 @@
     }
 
     _setLoading(on) {
+      this._loading = on;
       this.$('loading').classList.toggle('hidden', !on);
-      this.$('search-btn').disabled = on;
+      this._syncSearchButton();
+    }
+
+    /* Find My Hub is greyed out while a search runs or the box is empty. */
+    _syncSearchButton() {
+      if (this._fatal) return;
+      this.$('search-btn').disabled = Boolean(this._loading) || !this.$('address-input').value.trim();
+    }
+
+    _setAddress(label) {
+      this._setAddress(label);
+      this._syncSearchButton();
     }
 
     _showError(msg) {
