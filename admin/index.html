@@ -8,6 +8,21 @@
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <!--
+    Decap and marked are pinned to exact versions, with integrity hashes, so an
+    upstream release can't change what runs on the page editors sign in to, or
+    break the custom preview in preview.mjs. To upgrade, change the version and
+    recompute the hash:
+      curl -sL <url> | openssl dgst -sha384 -binary | openssl base64 -A
+    marked should match the version in package-lock.json, so the preview
+    renders markdown exactly as the build does.
+  -->
+  <script src="https://unpkg.com/decap-cms@3.20.0/dist/decap-cms.js"
+          integrity="sha384-HwuwUUFG7xQ+KVx/w3JXTR0f8lFB70dK+z1dLpZcbwrE2d8r6b18AxDgX4iuUl12"
+          crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/marked@18.1.3/lib/marked.umd.js"
+          integrity="sha384-tp/syYhgK+FeVVrz2SPmgKX5atVZ8P8hReAvOPUn58M265VNy1IbdmZAY7Jmd0gF"
+          crossorigin="anonymous"></script>
+  <script type="module" src="preview.mjs"></script>
 </body>
 </html>

@@ -1053,6 +1053,99 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   color: var(--color-text);
 }
 
+/* Hub page sections: the blocks editors stack in the CMS. Markup comes from
+   js/hub-page-render.mjs; the types are listed in admin/config.yml. */
+.hub-serving { margin-bottom: 1.5rem; }
+.hub-section { margin-top: 1.5rem; }
+.hub-section > :last-child,
+.hub-section > div > :last-child { margin-bottom: 0; }
+.hub-section ul,
+.hub-section ol { margin: 0 0 1rem 1.25rem; }
+
+/* Optional tinted band behind a section */
+.hub-bg--blue,
+.hub-bg--green,
+.hub-bg--yellow {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius);
+}
+.hub-bg--blue   { background: var(--surface-info); }
+.hub-bg--green  { background: var(--surface-success); }
+.hub-bg--yellow { background: var(--surface-warning); }
+
+.hub-section-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Image & text */
+.hub-image-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+.hub-image-text--left .hub-image-text-media { order: -1; }
+.hub-image-text-media { margin: 0; }
+.hub-image-text-media img,
+.hub-gallery-item img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  background: var(--surface-media);
+}
+
+/* Card grid */
+.hub-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.hub-tile {
+  background: var(--color-bg);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+.hub-bg--blue .hub-tile,
+.hub-bg--green .hub-tile,
+.hub-bg--yellow .hub-tile { background: var(--color-surface); }
+.hub-tile-icon {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.hub-tile h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+.hub-tile p { font-size: 0.92rem; margin-bottom: 0.5rem; }
+.hub-tile-link { font-size: 0.9rem; font-weight: 600; }
+
+/* Photo gallery */
+.hub-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.hub-gallery-item { margin: 0; }
+.hub-gallery-item img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.hub-gallery-item figcaption {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 640px) {
+  .hub-image-text { grid-template-columns: 1fr; }
+  .hub-image-text--left .hub-image-text-media { order: 0; }
+  .hub-detail { padding: 1.25rem; }
+}
+
 /* --- Resources -------------------------------------- */
 .resources-section {
   margin-bottom: 2.5rem;

@@ -5,6 +5,7 @@
   "description": "Static site for Seattle Emergency Hubs, with blog post pages generated from CMS markdown.",
   "scripts": {
     "build:blog": "node tools/build-blog.mjs",
+    "build:hubs": "node tools/build-hub-pages.mjs",
     "update:hubs": "node tools/update-hubs.mjs",
     "check": "npm run check:theme && npm run check:contrast && npm run test:theme",
     "check:contrast": "node tools/check-theme-contrast.mjs",

@@ -6,3 +6,8 @@ node_modules/
 # HTML. Run `npm run build:blog` after cloning to get a browsable site.
 blog/*.html
 content/posts.json
+
+# Build output of tools/build-hub-pages.mjs, for each hub whose page has moved
+# into the CMS (sources: content/hub-pages/<slug>.md). Add a line here when you
+# move another hub, and `git rm --cached` its old hand-written page.
+hubs/fremont.html
