@@ -165,6 +165,21 @@ For Netlify deploys, this is generated automatically from the environment variab
 
 For local/manual testing, you can also set the `seh-google-maps-api-key` meta tag directly in `hub-finder.html`.
 
+## Updating the Hub Finder's hub list
+
+The Hub Finder reads `data/hubs.kml`, a copy of the [Seattle NeighborLink Map](https://www.google.com/maps/d/u/0/viewer?mid=1mtS4LK_-BMm2TqP2su-Y1cIZUOk). After the map is edited, refresh the copy:
+
+```sh
+npm run update:hubs
+```
+
+The script downloads the map, lists every place that was added, removed or changed, layer by layer, and asks before saving. It keeps every layer of the map as Google exports it, except photos, which the site doesn't use. If the map hasn't changed, it says so and leaves the file alone. It refuses to save a download that isn't a map or has no "Sector Hubs" layers, and it warns before saving if a layer disappears or the map shrinks by more than 10%.
+
+It doesn't commit. Look over `git diff data/hubs.kml`, try the Hub Finder, then commit.
+
+- `npm run update:hubs -- --dry-run` shows the changes without saving.
+- `npm run update:hubs -- --file export.kml` compares a KML you exported by hand instead of downloading.
+
 ## Contact form
 
 `contact.html` posts to a Netlify Function (`netlify/functions/contact.mjs`, served at `/api/contact`) that checks a Cloudflare Turnstile spam challenge and then emails the message through [Resend](https://resend.com). Replies go straight to the sender: the email's Reply-To is the address they entered.
