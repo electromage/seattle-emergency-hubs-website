@@ -101,6 +101,11 @@
      purpose -- a dark value here leaves Google's dark text unreadable.
      A skin may tint it, but keep it light. */
   --embed-calendar-bg: #ffffff;
+  /* Dark mode fakes the calendar's dark mode by inverting the whole embed
+     and turning the hues back round (see the dark block). js/theme.js then
+     picks a bgcolor that comes out as --color-surface after the filter.
+     Leave it `none` to keep the calendar light. */
+  --embed-calendar-filter: none;
   /* Water on the Hub Finder map, which is drawn by the Maps JS API and
      so can genuinely follow the theme. */
   --map-water:         #c9dced;
@@ -183,6 +188,12 @@
   --overlay-menu-hover:     rgba(255,255,255,0.08);
 
   --map-water:        #0b2030;
+
+  /* Invert, then rotate the hues back so event colours keep their hue.
+     Inverting 88% rather than 100% turns Google's white panel dark grey
+     instead of pure black. js/theme.js undoes invert(<amount>)
+     hue-rotate(180deg) to pick bgcolor, so keep that shape. */
+  --embed-calendar-filter: invert(0.88) hue-rotate(180deg);
 
   --shadow:            0 2px 8px rgba(0,0,0,0.40);
 }
@@ -907,6 +918,7 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   min-height: 600px;
   border: 0;
   display: block;
+  filter: var(--embed-calendar-filter);
 }
 
 .calendar-frame-agenda {

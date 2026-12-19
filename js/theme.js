@@ -98,13 +98,41 @@
   }
 
   /**
+   * In dark mode the calendar iframe is drawn through
+   * `invert(<a>) hue-rotate(180deg)`, so its bgcolor has to be the colour that
+   * filter turns INTO the page's surface colour. hue-rotate(180deg) is its own
+   * inverse (to within rounding), and invert(a) maps v to a + v(1 - 2a), so:
+   * bgcolor = (hue-rotate-180(target) - a) / (1 - 2a). Where a channel can't
+   * be reached it is clamped, and the match is close rather than exact.
+   * Returns an rgb() string for toHex().
+   */
+  function throughInvertFilter(target, filter) {
+    var m1 = /invert\(\s*([\d.]+)(%?)\s*\)/.exec(filter);
+    var a = m1 ? parseFloat(m1[1]) / (m1[2] ? 100 : 1) : 1;
+    if (Math.abs(1 - 2 * a) < 0.01) return target;   // invert(0.5) is flat grey: nothing to solve
+    var hex = toHex(target).replace('#', '');
+    if (hex.length === 3) hex = hex.replace(/./g, '$&$&');
+    var c = [0, 2, 4].map(function (i) { return parseInt(hex.substr(i, 2), 16) / 255; });
+    // The CSS Filter Effects matrix for hue-rotate(180deg).
+    var m = [[-0.574, 1.430, 0.144], [0.426, 0.430, 0.144], [0.426, 1.430, -0.856]];
+    var out = m.map(function (row) {
+      var v = ((row[0] * c[0] + row[1] * c[1] + row[2] * c[2]) - a) / (1 - 2 * a);
+      return Math.round(Math.min(1, Math.max(0, v)) * 255);
+    });
+    return 'rgb(' + out.join(', ') + ')';
+  }
+
+  /**
    * Google Calendar's embed exposes one colour: bgcolor. It has no dark mode,
    * so --embed-calendar-bg stays light in both themes on purpose (see the
    * comment on the token). Changing the src reloads the iframe, so only touch
    * it when the value actually changed.
    */
   function syncCalendars() {
-    var bg = toHex(token('--embed-calendar-bg', '#ffffff'));
+    var filter = token('--embed-calendar-filter', 'none');
+    var bg = /invert/.test(filter)
+      ? toHex(throughInvertFilter(token('--color-surface', '#ffffff'), filter))
+      : toHex(token('--embed-calendar-bg', '#ffffff'));
     var frames = document.querySelectorAll('iframe[data-theme-bgcolor]');
     for (var i = 0; i < frames.length; i++) {
       var f = frames[i];
