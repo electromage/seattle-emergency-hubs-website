@@ -7,7 +7,13 @@ node_modules/
 blog/*.html
 content/posts.json
 
+# Build output of tools/build-hub-pages.mjs: the Hubs menu (every page in
+# hubs/) and the All Hubs directory (from data/hubs.kml). Run
+# `npm run build:hubs` after cloning.
+content/hub-index.json
+
 # Build output of tools/build-hub-pages.mjs, for each hub whose page has moved
 # into the CMS (sources: content/hub-pages/<slug>.md). Add a line here when you
 # move another hub, and `git rm --cached` its old hand-written page.
 hubs/fremont.html
+hubs/ravenna.html

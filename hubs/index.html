@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Seattle Emergency Hubs locations – find your neighborhood hub." />
   <title>Hubs – Seattle Emergency Hubs</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/uploads/favicon-64.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="../images/uploads/favicon-128.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="../images/uploads/favicon-256.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <script>try{var q=new URLSearchParams(location.search),t=q.get("theme"),m=q.get("mode");if(t!==null)localStorage.setItem("seh-skin",t);if(m==="dark"||m==="light")localStorage.setItem("seh-theme",m);var s=localStorage.getItem("seh-skin");if(s)document.documentElement.setAttribute("data-skin",s);if(localStorage.getItem("seh-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="stylesheet" href="../css/themes.css" />
@@ -18,10 +22,11 @@
   <main id="main-content">
 
     <h1 class="section-title">Our Hubs</h1>
-    <p class="mb-3">Seattle Emergency Hubs are community gathering points managed by trained neighborhood volunteers. Each hub serves as a coordination center for mutual aid and emergency response. Find your nearest hub below.</p>
+    <p class="mb-3">Seattle Emergency Hubs are community gathering points managed by trained neighborhood volunteers. Each hub serves as a coordination center for mutual aid and emergency response. Find your nearest hub below, or use the <a href="../hub-finder.html">Hub Finder</a> to search by address.</p>
 
-    <!-- Cards are rendered from content/hubs.json by js/hubs.js. -->
-    <div class="hubs-grid" id="hubs-grid"></div>
+    <!-- The directory is rendered by js/hubs.js from content/hub-index.json,
+         which npm run build:hubs generates from the NeighborLink Map (data/hubs.kml). -->
+    <div id="hubs-grid"></div>
 
     <div class="notice green mt-3">
       <strong>Start a hub in your neighborhood!</strong>
@@ -33,6 +38,7 @@
 
   <div id="site-footer-placeholder"></div>
 
+  <script src="../js/hubs.js"></script>
   <script src="../js/components.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/theme.js"></script>

@@ -28,7 +28,8 @@ collections:
         name: "slug"
         widget: "string"
         pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Lowercase letters, numbers and hyphens only, like fremont or rainier-valley"]
-        hint: "The page lives at hubs/<this>.html. Set it once when creating a page; changing it later does not move the page. For a new hub, also add it to Hubs → Hub List so it gets a card and a menu link."
+        hint: "The page lives at hubs/<this>.html. Set it once when creating a page; changing it later does not move the page. Every hub page is listed in the Hubs menu automatically."
+      - { label: "Old website", name: "formerWebsite", widget: "string", required: false, hint: "Optional. If this hub had its own website that it's retiring (example: https://www.ravennahub.org), enter it here. Hubs on the NeighborLink Map that still list that website will link to this page on the All Hubs page." }
       - { label: "Area served", name: "serving", widget: "string", required: false, hint: "The line under the heading. Example: Serving Fremont, Wallingford, and Green Lake" }
       - label: "Info boxes"
         name: "details"
@@ -154,33 +155,6 @@ collections:
       - { label: "Search description", name: "description", widget: "text", required: false, hint: "Optional. Shown in search results and link previews. Falls back to the excerpt." }
       - { label: "Link out instead of a post page", name: "externalUrl", widget: "string", required: false, hint: "Optional. For announcements that just point somewhere else — the card links straight there and no post page is built. Leave empty for a normal post." }
       - { label: "Draft", name: "draft", widget: "boolean", required: false, default: false, hint: "Draft posts are left out of the site entirely until unchecked." }
-
-  - name: "hubs"
-    label: "Hubs"
-    files:
-      - label: "Hub List (cards + nav menu)"
-        name: "registry"
-        file: "content/hubs.json"
-        format: "json"
-        fields:
-          - label: "Hubs"
-            name: "hubs"
-            widget: "list"
-            summary: "{{fields.name}}"
-            hint: "Drives the cards on the Hubs page and the Hubs dropdown in the site menu. The hub's own page lives at hubs/<slug>.html."
-            fields:
-              - { label: "Name", name: "name", widget: "string", hint: "Example: Ballard Hubs" }
-              - { label: "Slug", name: "slug", widget: "string", hint: "Matches the filename in hubs/. Example: 'ballard' for hubs/ballard.html." }
-              - { label: "Blurb", name: "blurb", widget: "text", hint: "One line shown on the hub card." }
-              - label: "Status"
-                name: "status"
-                widget: "select"
-                options: ["active", "forming", "inactive"]
-                default: "active"
-              - { label: "Metric label", name: "metricLabel", widget: "string", required: false, hint: "Second tile on the card. Example: Volunteers, Hubs." }
-              - { label: "Metric value", name: "metricValue", widget: "string", required: false, hint: "Leave both metric fields empty to show only the status tile." }
-              - { label: "External website", name: "externalUrl", widget: "string", required: false, hint: "Only for hubs that run their own site instead of a page here. Links out in a new tab." }
-              - { label: "Page filename", name: "page", widget: "string", required: false, hint: "Only if the file is not named <slug>.html." }
 
   - name: "brand"
     label: "Brand Assets"
