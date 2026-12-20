@@ -10,8 +10,9 @@ so one run of this script handles one hub. It:
   3. downloads every image, resizes and re-encodes it, and drops it in
      images/hubs/<slug>/
   4. writes hubs/<slug>.html using this site's markup
-  5. registers the hub in content/hubs.json, which is what builds the hub
-     cards and the Hubs nav dropdown
+
+The Hubs menu lists every page in hubs/, so the new page joins it on the next
+`npm run build:hubs` with nothing else to update.
 
 Then it prints a checklist of the things a script cannot decide: images with no
 alt text, links still pointing at the old site, and so on. Expect to hand-edit
@@ -40,7 +41,6 @@ Requires: beautifulsoup4, lxml, pillow
 
 import argparse
 import io
-import json
 import os
 import re
 import shutil
@@ -51,7 +51,6 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REGISTRY = os.path.join(REPO_ROOT, "content", "hubs.json")
 USER_AGENT = "seattle-emergency-hubs-migrator/1.0"
 
 try:
@@ -441,7 +440,7 @@ def process_images(node, slug, base_url, uploads_dir, max_width, quality, dry_ru
 # Links
 # --------------------------------------------------------------------------
 
-def process_links(node, base_url, registry_slugs):
+def process_links(node, base_url, hub_slugs):
     """Repoints old-site links at the new site where possible; reports the rest."""
     report = []
     for a in node.find_all("a"):
@@ -467,7 +466,7 @@ def process_links(node, base_url, registry_slugs):
         if "seattleemergencyhubs.org" in parsed.netloc:
             first = parsed.path.strip("/").split("/")[0]
             # A link to another hub's subsite becomes a link to its new page.
-            if first in registry_slugs and parsed.path.strip("/") == first:
+            if first in hub_slugs and parsed.path.strip("/") == first:
                 a["href"] = first + ".html"
                 continue
             report.append(("old-site link", url, a.get_text(strip=True)))
@@ -573,44 +572,15 @@ def render_body(node):
 
 
 # --------------------------------------------------------------------------
-# Registry
+# Existing hub pages
 # --------------------------------------------------------------------------
 
-def load_registry():
-    with open(REGISTRY, encoding="utf-8") as fh:
-        return json.load(fh)
-
-
-def upsert_registry(args, dry_run):
-    data = load_registry()
-    hubs = data.get("hubs", [])
-
-    entry = {
-        "slug": args.slug,
-        "name": args.name,
-        "blurb": args.blurb,
-        "status": args.status,
-    }
-    if args.metric_value:
-        entry["metricLabel"] = args.metric_label
-        entry["metricValue"] = args.metric_value
-
-    existing = next((h for h in hubs if h.get("slug") == args.slug), None)
-    if existing:
-        existing.update(entry)
-        action = "updated"
-    else:
-        hubs.append(entry)
-        action = "added"
-
-    hubs.sort(key=lambda h: h.get("name", "").lower())
-    data["hubs"] = hubs
-
-    if not dry_run:
-        with open(REGISTRY, "w", encoding="utf-8") as fh:
-            json.dump(data, fh, indent=2, ensure_ascii=False)
-            fh.write("\n")
-    return action
+def existing_hub_slugs():
+    """Slugs of the hub pages already in hubs/. The Hubs menu is built from
+    these pages (tools/build-hub-pages.mjs), so there is no list to update."""
+    folder = os.path.join(REPO_ROOT, "hubs")
+    return {os.path.splitext(n)[0] for n in os.listdir(folder)
+            if n.endswith(".html") and n != "index.html"}
 
 
 # --------------------------------------------------------------------------
@@ -686,8 +656,7 @@ def main():
     clean_content(node)
     dropped = strip_template_artifacts(node, args.drop_text)
     normalize_text(node)
-    registry_slugs = {h.get("slug") for h in load_registry().get("hubs", [])}
-    link_report = process_links(node, base_url, registry_slugs)
+    link_report = process_links(node, base_url, existing_hub_slugs() | {args.slug})
     image_report = process_images(
         node, args.slug, base_url, args.uploads,
         args.max_image_width, args.jpeg_quality, args.dry_run,
@@ -714,13 +683,10 @@ def main():
         with open(dest, "w", encoding="utf-8") as fh:
             fh.write(page)
 
-    action = upsert_registry(args, args.dry_run)
-
     # ---- report ----
     print("\n" + "=" * 68)
     print("Hub:      %s (%s)" % (args.name, args.slug))
     print("Page:     hubs/%s.html" % args.slug)
-    print("Registry: %s content/hubs.json" % action)
     print("=" * 68)
 
     if image_report:
@@ -746,7 +712,7 @@ def main():
             print("      %s  (%r)" % (url, text))
     print("  - Read the page top to bottom: heading order and section flow are")
     print("    a judgement call the script does not make.")
-    print("  - Check content/hubs.json: status, blurb, and the metric tile.")
+    print("  - Run npm run build:hubs: the hub joins the Hubs menu automatically.")
     print("  - Cross-check hub locations and captains against data/hubs.kml.")
 
 

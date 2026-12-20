@@ -60,7 +60,7 @@
           <button class="dropdown-btn" aria-haspopup="true" aria-expanded="false">
             Hubs <span class="caret" aria-hidden="true">▾</span>
           </button>
-          <!-- Individual hubs are appended from content/hubs.json by js/hubs.js.
+          <!-- Hub pages are appended from content/hub-index.json by js/hubs.js.
                "All Hubs" stays static so the menu still works if that fetch fails. -->
           <ul class="dropdown-menu" role="list" data-hub-menu>
             <li><a href="${prefix}hubs/index.html">All Hubs</a></li>

@@ -1,69 +1,42 @@
 # seattle-emergency-hubs-website
 
-## Blog authoring workflow for non-technical contributors
+## The content manager (CMS)
 
-This site reads the home page blog feed from `content/posts.json` and automatically sorts posts with the newest date first.
+Editors use the Decap CMS at `/admin/` to change the site without touching code. It covers:
 
-### Where to edit blog posts
+- **Hub Pages**: each hub's own page, built from sections (see "Hub pages in the CMS" below). Every hub page appears in the Hubs menu automatically.
+- **Blog Posts**: one markdown file per post in `content/posts/`. The build (`npm run build:blog`) turns each into `blog/<slug>.html` and rebuilds `content/posts.json`, which feeds the home page, newest first.
+- **Brand Assets**: the brand guide and member photo library.
 
-- Contributors go to `/admin/` and use a form UI to add/edit posts.
-- The CMS writes to `content/posts.json` in the repo.
-- The home page (`index.html`) automatically renders those posts.
+When an editor publishes, the CMS commits the change to `main` on GitHub, and Netlify rebuilds and deploys the site, usually within a minute or two.
 
-## GitHub Pages CMS setup (no Netlify required)
+### How sign-in works
 
-You mentioned you host on GitHub Pages, so this repo is now configured for Decap's **GitHub backend** (not Netlify `git-gateway`).
+Editors sign in with **Netlify Identity** (an email and password, or Google if you turn that on), and the CMS saves through Netlify's **Git Gateway** (`backend: git-gateway` in `admin/config.yml`). Editors don't need GitHub accounts.
 
-See `admin/config.yml`:
+Both are switched on in the Netlify dashboard for this site, under **Identity**. Check two settings there:
 
-```yml
-backend:
-  name: github
-  repo: YOUR_GITHUB_ORG_OR_USER/seattle-emergency-hubs-website
-  branch: main
-  base_url: https://YOUR-OAUTH-BROKER.example.com
-  auth_endpoint: auth
-```
+- **Registration** must be **Invite only**. If it's Open, anyone can sign up and publish to the site.
+- **Git Gateway** (Identity → Services) must stay enabled, or editors can sign in but not save.
 
-### How authentication works on GitHub Pages
+Everyone who can sign in can edit and publish everything in the CMS; there are no per-section permissions.
 
-Decap CMS needs a small OAuth broker service to complete GitHub login securely.
+### Adding an editor
 
-- `/admin/` redirects users to GitHub sign-in.
-- The OAuth broker exchanges the code for a token.
-- Decap uses that token to commit changes to your repo.
+1. In Netlify, open the site, go to **Identity**, and click **Invite users**.
+2. Enter their email address and send the invite.
+3. They click **Accept the invite** in Netlify's email. It opens the home page, where they choose a password and are taken into the CMS. (`index.html` loads Netlify's sign-in widget for exactly this; don't remove it.)
+4. From then on they sign in at `/admin/`.
 
-GitHub Pages alone cannot host this token-exchange backend, so you must run the OAuth broker separately (for example on a tiny serverless function/service).
+If the email doesn't arrive, have them check spam, or delete the user and invite them again.
 
-### Who is authorized to post?
+### Removing an editor
 
-Anyone who can:
+In Netlify, go to **Identity**, open the user, and delete them. They can no longer sign in or publish.
 
-1. Log in via your GitHub OAuth app, and
-2. Push to the configured repository/branch.
+### If the CMS stops working
 
-In practice, for this simple setup, authors should be GitHub collaborators (or org members) with write access to this repo.
-
-### How to add an author
-
-1. Add them as a collaborator on the repository (or give write access via your GitHub org/team).
-2. Share `/admin/` URL.
-3. They sign in with GitHub and can edit posts.
-
-### How to remove an author
-
-1. Remove their write access from the repository (or org/team).
-2. Optionally revoke/rotate OAuth app credentials if needed.
-
-After access is removed, they can no longer publish through the CMS.
-
-## Required one-time edits before this works
-
-1. In `admin/config.yml`, replace `repo` with your real `owner/repo`.
-2. Set `base_url` to your real OAuth broker URL.
-3. Keep `auth_endpoint` aligned with that broker's route (commonly `auth`).
-
-If you want, I can also add a concrete, step-by-step OAuth broker deployment guide next (Cloudflare Workers, Netlify Function, or Render), so you can copy/paste it.
+Netlify has deprecated Git Gateway: it still works, but only gets security fixes. If saving starts failing, the planned replacement is [DecapBridge](https://decapbridge.com/), which also lets editors sign in without GitHub accounts and only needs a change to `backend` in `admin/config.yml`.
 
 ## Brand assets
 
@@ -174,9 +147,11 @@ How it fits together:
 - `content/hub-pages/<slug>.md` holds a hub's content. The CMS edits these.
 - `npm run build:hubs` (`tools/build-hub-pages.mjs`) turns each into `hubs/<slug>.html`. Netlify runs it on every deploy, and it stops the deploy if a page has a problem, such as an image without a description.
 - `js/hub-page-render.mjs` draws the page. The build and the CMS preview (`admin/preview.mjs`) both use it, so the preview always matches the published page.
-- Generated pages aren't committed (see `.gitignore`). Run `npm run build:hubs` after cloning to see them locally.
+- The same build writes `content/hub-index.json`, which `js/hubs.js` reads for the **Hubs menu** (every page in `hubs/`, CMS-built or hand-written) and the **All Hubs directory** (every hub on the NeighborLink Map, `data/hubs.kml`, by sector: green tiles with captain and contact for active hubs, red tiles asking for a captain for the rest). A directory tile links to a hub page here when the map entry's website points at it: either the old `seattleemergencyhubs.org/<slug>/` address, or the "Old website" a CMS page lists (Ravenna lists ravennahub.org).
+- Generated files aren't committed (see `.gitignore`). Run `npm run build:hubs` after cloning to see them locally.
+- Hub details (captains, contacts, status) live in the NeighborLink Map for now; refresh the site's copy with `npm run update:hubs`.
 
-Fremont is the first hub moved over; the others are still hand-written HTML in `hubs/`. To move another hub:
+Fremont and Ravenna are in the CMS; the others are still hand-written HTML in `hubs/`. To move another hub:
 
 1. Create `content/hub-pages/<slug>.md` with its content, using `fremont.md` as the pattern (or create it in the CMS).
 2. Add `hubs/<slug>.html` to `.gitignore` and run `git rm --cached hubs/<slug>.html`.

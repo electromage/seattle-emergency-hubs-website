@@ -50,7 +50,10 @@ export function renderHubMain(page, { markdown, asset = (p) => p }) {
   const md = (text) => (text ? externalLinksInNewTab(markdown(String(text))) : '');
   const img = (path) => escapeHtml(safeUrl(asset(String(path ?? ''))));
 
-  const heading = (text, tag = 'h2') => (text ? `<${tag}>${escapeHtml(text)}</${tag}>` : '');
+  // Section headings get an id from their text, so a page can link to its own sections (#get-involved).
+  const anchor = (text) => String(text).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const heading = (text, tag = 'h2') => (text
+    ? `<${tag}${tag === 'h2' && anchor(text) ? ` id="${anchor(text)}"` : ''}>${escapeHtml(text)}</${tag}>` : '');
 
   const buttons = (list) => {
     const items = (list || [])
