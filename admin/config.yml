@@ -36,7 +36,7 @@ collections:
         widget: "list"
         required: false
         summary: "{{fields.label}}: {{fields.value}}"
-        hint: "The grid of small boxes under the heading: status, coordinator, meeting time, and so on. Drag to reorder."
+        hint: "The grid of small boxes under the heading: status, Hub Captain, meeting time, and so on. Drag to reorder."
         fields:
           - { label: "Label", name: "label", widget: "string", hint: "Example: Regular Meeting" }
           - { label: "Value", name: "value", widget: "string", hint: "Example: 1st Wednesday, 6:00 PM" }
