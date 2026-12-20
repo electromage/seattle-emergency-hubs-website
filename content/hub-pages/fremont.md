@@ -8,7 +8,7 @@ details:
     value: ✅ Active
   - label: Volunteers
     value: 15 volunteers
-  - label: Hub Coordinator
+  - label: Hub Captain
     value: Sam T.
   - label: Regular Meeting
     value: 1st Wednesday, 6:00 PM
