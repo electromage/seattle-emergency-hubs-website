@@ -1465,6 +1465,15 @@ h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
   .site-nav.open {
     display: block;
   }
+  /* The menu opens as its own row under the header bar. Keep the theme
+     toggle in the bar, beside the menu button, and hide it while the menu
+     is open so it neither joins the menu nor moves the close button. */
+  .site-nav {
+    order: 1;
+  }
+  .site-nav.open ~ .theme-toggle {
+    visibility: hidden;
+  }
 
   .header-inner {
     flex-wrap: wrap;
