@@ -16,10 +16,10 @@
   const src = (document.currentScript && document.currentScript.getAttribute('src')) || '';
   const prefix = src.replace('js/components.js', '');
 
-  /* ===== Alpha Banner ===== */
-  const alphaBannerHTML = `<div class="alpha-site-banner" role="note" aria-label="Alpha version notice">
-  <span class="alpha-site-banner-label">Alpha</span>
-  <span class="alpha-site-banner-text">Testing/demo site. Data may be incomplete or outdated. <a href="https://seattleemergencyhubs.org" target="_blank" rel="noopener noreferrer">seattleemergencyhubs.org</a> is the official site.</span>
+  /* ===== Site notice ===== */
+  const siteNoticeHTML = `<div class="site-notice" role="note" aria-label="New website notice">
+  <span class="site-notice-label">New</span>
+  <span class="site-notice-text">Welcome to our new website! We're still working on it, so some pages may be incomplete. Spot a problem? <a href="${prefix}contact.html">Let us know</a>.</span>
 </div>`;
 
   /* ===== Header ===== */
@@ -56,7 +56,7 @@
           <a href="${prefix}map.html">Map</a>
         </li>
 
-        <li>
+        <li class="nav-hubs">
           <button class="dropdown-btn" aria-haspopup="true" aria-expanded="false">
             Hubs <span class="caret" aria-hidden="true">▾</span>
           </button>
@@ -130,7 +130,7 @@
   /* ===== Inject ===== */
   const headerEl = document.getElementById('site-header-placeholder');
   if (headerEl) {
-    headerEl.insertAdjacentHTML('beforebegin', alphaBannerHTML);
+    headerEl.insertAdjacentHTML('beforebegin', siteNoticeHTML);
     headerEl.outerHTML = headerHTML;
 
     // Fill the Hubs dropdown from the registry, now that the menu is in the DOM.

@@ -4,3 +4,41 @@
 
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "GOOGLE_MAPS_API_KEY,TURNSTILE_SITE_KEY"
+
+# --- Old-site addresses -----------------------------------------------------
+# Links elsewhere on the web still point at pages of the previous
+# seattleemergencyhubs.org. Send them to the new pages with a permanent
+# redirect. Netlify matches these with or without a trailing slash, and keeps
+# any query string.
+[[redirects]]
+  from = "/seattle-emergency-neighborlink-map"
+  to = "/map.html"
+  status = 301
+
+# Hub subsites of the old site whose new pages are hand-written (not in the
+# CMS). CMS hub pages get theirs generated into _redirects from their
+# "Old website" field by tools/build-hub-pages.mjs.
+[[redirects]]
+  from = "/ballard"
+  to = "/hubs/ballard.html"
+  status = 301
+[[redirects]]
+  from = "/ballard/*"
+  to = "/hubs/ballard.html"
+  status = 301
+[[redirects]]
+  from = "/capitol-hill"
+  to = "/hubs/capitol-hill.html"
+  status = 301
+[[redirects]]
+  from = "/capitol-hill/*"
+  to = "/hubs/capitol-hill.html"
+  status = 301
+[[redirects]]
+  from = "/west-seattle"
+  to = "/hubs/west-seattle.html"
+  status = 301
+[[redirects]]
+  from = "/west-seattle/*"
+  to = "/hubs/west-seattle.html"
+  status = 301

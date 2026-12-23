@@ -1,6 +1,7 @@
 ---
 title: Fremont Hub
 slug: fremont
+formerWebsite: https://seattleemergencyhubs.org/fremont/
 serving: Serving Fremont, Wallingford, and Green Lake
 description: Fremont Hub – Seattle Emergency Hub serving Fremont, Wallingford, and Green Lake.
 details:

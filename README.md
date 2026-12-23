@@ -147,14 +147,16 @@ How it fits together:
 - `content/hub-pages/<slug>.md` holds a hub's content. The CMS edits these.
 - `npm run build:hubs` (`tools/build-hub-pages.mjs`) turns each into `hubs/<slug>.html`. Netlify runs it on every deploy, and it stops the deploy if a page has a problem, such as an image without a description.
 - `js/hub-page-render.mjs` draws the page. The build and the CMS preview (`admin/preview.mjs`) both use it, so the preview always matches the published page.
-- The same build writes `content/hub-index.json`, which `js/hubs.js` reads for the **Hubs menu** (every page in `hubs/`, CMS-built or hand-written) and the **All Hubs directory** (every hub on the NeighborLink Map, `data/hubs.kml`, by sector: green tiles with captain and contact for active hubs, red tiles asking for a captain for the rest). A directory tile links to a hub page here when the map entry's website points at it: either the old `seattleemergencyhubs.org/<slug>/` address, or the "Old website" a CMS page lists (Ravenna lists ravennahub.org).
-- Generated files aren't committed (see `.gitignore`). Run `npm run build:hubs` after cloning to see them locally.
+- The same build writes `content/hub-index.json`, which `js/hubs.js` reads for the **Hubs menu** (every page in `hubs/`, CMS-built or hand-written, shown by neighborhood name) and the **All Hubs directory** (every hub on the NeighborLink Map, `data/hubs.kml`, by sector: green tiles with captain and contact for active hubs, red tiles asking for a captain for the rest). A directory tile links to a hub page here when the map entry's website points at it: either the old `seattleemergencyhubs.org/<slug>/` address, or the "Old website" a CMS page lists (Madison Park lists seattleemergencyhubs.org/madisonpark/, Ravenna lists ravennahub.org).
+- **Old-site redirects:** when a CMS page's "Old website" is one of the previous site's hub subsites (`seattleemergencyhubs.org/<folder>/`), the build writes `_redirects` so that address, and every old post and page under it, permanently redirects to the hub page. The hand-written pages' redirects (Ballard, Capitol Hill, West Seattle) and the old map address are in `netlify.toml`.
+- Generated files aren't committed (see `.gitignore`, which ignores every `hubs/*.html` except the All Hubs page and the hand-written hub pages). Run `npm run build:hubs` after cloning to see them locally.
+- Images for hub pages are in `images/hubs/<slug>/`; documents a hub links to are in `content/hub-files/<slug>/`.
 - Hub details (captains, contacts, status) live in the NeighborLink Map for now; refresh the site's copy with `npm run update:hubs`.
 
-Fremont and Ravenna are in the CMS; the others are still hand-written HTML in `hubs/`. To move another hub:
+Most hubs are in the CMS. Ballard, Beacon Hill, Capitol Hill, Rainier Valley and West Seattle are still hand-written HTML in `hubs/`. To move one of them:
 
 1. Create `content/hub-pages/<slug>.md` with its content, using `fremont.md` as the pattern (or create it in the CMS).
-2. Add `hubs/<slug>.html` to `.gitignore` and run `git rm --cached hubs/<slug>.html`.
+2. Delete its `!hubs/<slug>.html` line in `.gitignore` and run `git rm --cached hubs/<slug>.html`. If it had an old-site address, move its redirect from `netlify.toml` to the page's "Old website" field.
 3. Run `npm run build:hubs` and compare the page with the old one.
 
 To add a new kind of section, add it in three places: the `types` list in `admin/config.yml`, a renderer in `js/hub-page-render.mjs`, and its styles under "Hub page sections" in `css/style.css`.

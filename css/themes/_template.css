@@ -49,7 +49,7 @@
      Keep the three brand colours similar in lightness so one ink serves
      all three. */
   --color-on-brand:     #fff;
-  /* Ink on --color-alert (the alpha banner), which stays dark red in
+  /* Ink on --color-alert (alert buttons), which stays dark red in
      every theme -- so this usually stays light even when the one above
      goes dark. */
   --color-on-alert:     #fff;
@@ -66,7 +66,7 @@
   /* -- Semantic roles -------------------------------- */
   --color-success:      #1e8449;
   --color-danger:       #c0392b;
-  --color-alert:        #b91c1c;  /* alpha banner background */
+  --color-alert:        #b91c1c;  /* alert button background */
 
   /* -- Tinted panels --------------------------------- */
   /* Notice boxes, callouts, do/don't lists. Keep these close to
@@ -106,7 +106,7 @@
   --overlay-nav-hover:      rgba(0,0,0,0.08);
   --overlay-menu:           rgba(0,0,0,0.04);
   --overlay-menu-hover:     rgba(0,0,0,0.06);
-  --overlay-chip:           rgba(255, 255, 255, 0.16);  /* on the alpha banner */
+  --overlay-chip:           rgba(255, 255, 255, 0.16);  /* chip on a dark background */
   --overlay-scrim:          rgba(10, 18, 28, 0.72);     /* behind modals       */
   --overlay-dialog-border:  rgba(255, 255, 255, 0.18);
 

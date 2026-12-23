@@ -146,7 +146,7 @@
     load()
       .then(function (data) {
         const items = data.pages.map((p) =>
-          `<li><a href="${escapeHtml(prefix + 'hubs/' + p.slug + '.html')}">${escapeHtml(p.name)}</a></li>`);
+          `<li><a href="${escapeHtml(prefix + 'hubs/' + p.slug + '.html')}">${escapeHtml(p.short || p.name)}</a></li>`);
         menu.insertAdjacentHTML('beforeend', items.join(''));
       })
       .catch(function () {

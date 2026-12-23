@@ -11,9 +11,18 @@ content/posts.json
 # hubs/) and the All Hubs directory (from data/hubs.kml). Run
 # `npm run build:hubs` after cloning.
 content/hub-index.json
+# Old-site redirects, from each CMS hub page's "Old website".
+_redirects
 
-# Build output of tools/build-hub-pages.mjs, for each hub whose page has moved
-# into the CMS (sources: content/hub-pages/<slug>.md). Add a line here when you
-# move another hub, and `git rm --cached` its old hand-written page.
-hubs/fremont.html
-hubs/ravenna.html
+# Hub pages are build output of tools/build-hub-pages.mjs (sources:
+# content/hub-pages/<slug>.md), so a hub added in the CMS needs no change here.
+# The exceptions are the All Hubs page and the hub pages still written by hand:
+# when you move one of those into the CMS, delete its line below and
+# `git rm --cached` the page.
+hubs/*.html
+!hubs/index.html
+!hubs/ballard.html
+!hubs/beacon-hill.html
+!hubs/capitol-hill.html
+!hubs/rainier-valley.html
+!hubs/west-seattle.html

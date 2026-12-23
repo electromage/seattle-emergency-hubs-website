@@ -121,7 +121,7 @@ const PAIRS = [
   ['--color-on-brand',    '--color-primary',      4.5, 'button text on primary'],
   ['--color-on-brand',    '--color-secondary',    4.5, 'button text on secondary'],
   ['--color-on-brand',    '--color-accent',       4.5, 'button text on accent'],
-  ['--color-on-alert',    '--color-alert',        4.5, 'alpha banner text'],
+  ['--color-on-alert',    '--color-alert',        4.5, 'alert button text'],
   ['--color-footer-text', '--color-footer-bg',    4.5, 'footer text'],
   ['--color-text',        '--surface-info',       4.5, 'text in info notice'],
   ['--color-text',        '--surface-warning',    4.5, 'text in warning notice'],
